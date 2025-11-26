@@ -72,5 +72,4 @@ python3 scripts/extract_cisco_products.py
 ## Notes
 
 - Some part numbers have case differences between template and CCW (e.g., "Faceplate" vs "FACEPLATE")
-- All 2,070 template products have been matched and extracted
-- 84 additional products were found in CCW that weren't in the original template
+- All 2,071 template products have been matched and extracted with 100% coverage
