@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# HTML resource folders (from "Save Webpage Complete")
+*_files/
+
+# Python
+__pycache__/
+*.pyc

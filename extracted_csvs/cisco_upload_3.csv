@@ -1,0 +1,351 @@
+Part Number,Product Description,Unit List Price
+HS-W-322-C-USB,Headset 322 Wired Dual On-Ear Carbon Black USB-A,227.58
+HWIC-1ADSL,,779.38
+HWIC-1CE1T1-PRI,^1 port channelized T1/E1 and PRI HWIC (data only),3325.34
+HWIC-1DSU-T1,^1-Port T1/Fractional T1 DSU/CSU WAN Interface Card,1247.00
+HWIC-1FE,^1-port 10/100 Routed Port HWIC,935.25
+HWIC-1GE-SFP,^GigE High Speed WIC With One SFP Slot,2078.34
+HWIC-1T,^1-Port Serial WAN Interface Card,519.59
+HWIC-2FE,^Two 10/100 routed port HWIC,1870.51
+HWIC-2T,^2-Port Serial WAN Interface Card,935.25
+HWIC-3G-CDMA=,"^3G HWIC Generic EVDO Rev A/0/1xRTT-800/1900MHz, IOS15.0(1)M1",852.98
+HWIC-4ESW,Four port 10/100 Ethernet switch interface card,441.65
+HWIC-4T,4-Port Serial HWIC,3533.18
+HWIC-4T1/E1,4 port clear channel T1/E1 HWIC,4364.51
+HX-CPU-E52609E,^1.70 GHz E5-2609 v4/85W 8C/20MB Cache/DDR4 1866MHz,1409.01
+HX220C-M4S,^Cisco HX220c M4 Hyperflex System,4321.22
+HXAF240C-BZL-M4SX,^HXAF240C M4 Security Bezel,171.23
+HXAF240C-M4SX,^Cisco HX240c M4 All-Flash Hyperflex System,5130.93
+IE-1000-4P2S-LM,IE1000 with 4 FE Copper PoE+ ports and 2 GE SFP uplinks,2041.53
+IE-1000-4T1T-LM,IE1000 with 4 FE Copper ports and 1 FE Copper uplinks,925.51
+IE-1000-6T2T-LM,IE1000 with 6 FE Copper ports and 2 FE Copper uplinks,1322.88
+IE-1000-8P2S-LM,IE1000 with 8 FE Copper PoE+ ports and 2 GE SFP uplinks,2637.26
+IE-2000-16PTC-G-E,^IE2000 with 16FE Copper (4 PoE+) and 2GE uplinks (Lan Base),5130.93
+IE-2000-16TC-G-E,"^IE2000 with 16FE Copper, 2GE SFP/T and 2FE SFP (Lan Base)",3975.09
+IE-2000-16TC-L,"^IE2000 with 16FE Copper, 2FE SFP/T and 2FE SFP (Lan Lite)",3207.75
+IE-2000-4TS-G-B,^IE2000 with 4 FE Copper ports and 2 GE SFP ports (Lan Base),1791.85
+IE-2000-8TC-B,^IE2000 with 8FE Copper ports and 2FE uplinks (Lan Base),2177.12
+IE-2000-8TC-G-B,^IE2000 with 8FE Copper ports and 2GE uplinks (Lan Base),2433.98
+IE-2000-8TC-G-E,^IE2000 with 8FE Copper ports and 2GE Combo (Lan Base) - 1588,2802.01
+IE-2000-8TC-G-N,^IE2000 with 8FE Copper ports and 2GE Combo (Enhan. Lan Base),3332.96
+IE-3000-4TC,"Cisco IE 3000 Switch, 4 10/100 + 2 T/SFP",2379.74
+IE-3000-8TC,"Cisco IE 3000 Switch, 8 10/100 + 2 T/SFP",2876.10
+IE-3000-8TC-E,IE 3000 8-Port Base Switch w/ Layer 3,6633.28
+IE-3100-18T2C-E,"IE3100 w/18GE Copper, 2GE Combo,Fixed sys,Network Essentials",4900.27
+IE-3200-8P2S-E,"Catalyst IE3200 with 8 GE PoE+ & 2 GE SFP, Fixed System, NE",8051.61
+IE-3300-8P2S-A,"Catalyst IE3300 with 8 GE PoE/PoE+ and 2 GE SFP, Modular, NA",12863.97
+IE-3300-8P2S-E,"Catalyst IE3300 with 8 GE PoE+ and 2 GE SFP, Modular, NE",9127.76
+IE-3300-8T2S-A,"Catalyst IE3300 with 8 GE Copper and 2 GE SFP, Modular, NA",8104.94
+IE-3300-8T2S-E,"Catalyst IE3300 with 8 GE Copper and 2 GE SFP, Modular, NE",4376.90
+IE-3300-8T2X-A,"Catalyst IE3300 w/ 8 GE Copper & 2 10G SFP, Modular, NA",10378.03
+IE-3400-8P2S-A,"Catalyst IE3400 with 8 GE PoE/PoE+ and 2 GE SFP, Modular, NA",14881.43
+IE-4000-4GS8GP4G-E,"IE4000 with 4GE SFP, 8GE PoE+ and 4GE combo uplink ports",10702.37
+IE-4010-16S12P,"IE4010 w/ 12GE SFP, 12GE Copper PoE+ & 4GE SFP uplink ports",9285.21
+IE-4010-4S24P,IE4010 with 24GE Copper PoE+ ports and 4GE SFP uplink ports,12116.18
+IE-5000-12S12P-10G,"^IE5000 with 12GE Copper PoE+, 12FE/GE SFP & 4 1G/10G SFP up",30817.33
+IE-5000-16S12P,"^IE5000 with 12GE Copper PoE+, 12FE/GE SFP & 4 1G SFP uplinks",14269.54
+IEM-3000-4PC,,0.00
+IEM-3000-8TM,,0.00
+IEM-3300-16P,^Catalyst IE3300 Rugged 16 Port GE PoE+ Exp Module,3242.21
+IEM-3300-16T,^Catalyst IE3300 Rugged 16 Port GE Copper Exp Module,2593.76
+IEM-3300-8P,^Catalyst IE3300 Rugged 8 Port GE PoE+ Exp Module,2026.38
+IEM-3300-8S,^Catalyst IE3300 Rugged 8 Port SFP Fiber Exp Module,0.00
+IEM-3300-8T,Catalyst IE3300 Rugged 8 Port GE Copper Exp Module,0.00
+IEM-3400-8S,^Catalyst IE3400 Rugged 8 Port SFP Fiber Adv Exp Module,0.00
+IEM3300-14T2S,,0.00
+IPS-4240-K9,^^^IPS 4240 Appliance Sensor,12036.98
+IR1101-K9,Cisco IR1101 Industrial Integrated Services Router Rugged,2140.45
+IR829-2LTE-EA-BK9,"^829 Industrial ISR, LTE multimode US, 802.11n FCC",5087.10
+IR829-PWR125W-AC,^PWRSPLY AC/DC for IR829,171.23
+ISR4221/K9,"Cisco ISR 4221 (2GE,2NIM,8G FLASH,4G DRAM,IPB)",2202.96
+ISR4321-AX/K9,"Cisco ISR 4321 AX Bundle w/APP, SEC lic",5237.59
+ISR4321-K9,,0.00
+ISR4321-SEC/K9,Cisco ISR 4321 Sec bundle w/SEC license,4663.49
+ISR4321-V/K9,"Cisco ISR 4321 Bundle, w/UC License",4835.31
+ISR4321/K9,"Cisco ISR 4321 (2GE,2NIM,4G FLASH,4G DRAM,IPB)",3318.85
+ISR4331-AX/K9,"Cisco ISR 4331 AX Bundle w/ APP,SEC lic",8117.84
+ISR4331-K9,,0.00
+ISR4331-SEC/K9,Cisco ISR 4331 Sec bundle w/SEC license,6968.91
+ISR4331-V/K9,"Cisco ISR 4331 UC Bundle, PVDM4-32, UC License",7784.05
+ISR4331-VSEC/K9,"Cisco ISR 4331 Bundle w/UC & Sec Lic, PVDM4-32",9972.95
+ISR4331/K9,"Cisco ISR 4331 (3GE,2NIM,1SM,4G FLASH,4G DRAM,IPB)",5400.35
+ISR4351-AX/K9,"Cisco ISR 4351 AX Bundle w/ APP,SEC lic",18366.55
+ISR4351-AXV/K9,"Cisco ISR 4351 AXV Bundle,PVDM4-64 w/APP,SEC,UC License",23728.20
+ISR4351-SEC/K9,Cisco ISR 4351 Sec bundle w/SEC license,14677.24
+ISR4351-V/K9,"Cisco ISR 4351 UC Bundle, PVDM4-64, UC License",19229.83
+ISR4351-VSEC/K9,"Cisco ISR 4351 Bundle with UC & Sec Lic, PVDM4-64",22332.96
+ISR4351/K9,"Cisco ISR 4351 (3GE,3NIM,2SM,4G FLASH,4G DRAM,IPB)",13209.21
+ISR4431-AX/K9,Cisco ISR 4431 AX Bundle with APP and SEC license,25713.93
+ISR4431-SEC/K9,Cisco ISR 4431 Sec bundle w/SEC license,21142.21
+ISR4431-V/K9,"Cisco ISR 4431 UC Bundle, PVDM4-64, UC License",23013.90
+ISR4431/K9,"Cisco ISR 4431 (4GE,3NIM,8G FLASH,4G DRAM,IPB)",17129.53
+ISR4451-X-SEC/K9,"Cisco ISR 4451 Sec Bundle, w/SEC license",31146.82
+ISR4451-X-V/K9,"Cisco ISR 4451 UC Bundle, PVDM4-64, UC Lic",32656.61
+ISR4451-X/K9,"Cisco ISR 4451 (4GE,3NIM,2SM,8G FLASH,4G DRAM)",27850.78
+ISR4461/K9,"Cisco ISR 4461 (2x10GE+4x1GE,3NIM,3SM,8G FLASH,4G DRAM)",34043.81
+IW-6300H-AC-B-K9,"^Industrial Wireless AP 6300, AC input, Hazloc, B Domain",7699.44
+IW3702-4E-B-K9,"Industrial Wireless AP 3702, 4 RF ports on top, B reg domain",5959.66
+KIT-MNTG-09=,Mounting Kit For CISCO7609/Cat6509-NEB-A chassis,202.64
+L-CP-E2M-88XX-CNV,,0.00
+L-FPR1000-ASA,,0.00
+M-ASR1001X-16GB,^Cisco ASR1001-X 16GB DRAM,13454.14
+MA-ANT-25,Meraki Dual Band Patch Antenna,426.86
+MA-CBL-40G-50CM,"Meraki 40GbE QSFP Cable, 0.5 Meter",134.48
+MA-PWR-250WAC,Meraki 250WAC PSU,687.31
+MA-QSFP-40G-SR-BD,Meraki SR-BD QSFP 40G Transceiver,1339.30
+MA-SFP-10GB-LR,Meraki 10G Base LR Single-Mode,4886.30
+MA-SFP-1GB-LX10,Meraki 1000Base LX10 Single-Mode,1216.99
+MA-SFP-1GB-TX,Meraki 1 GbE SFP Copper Module,531.21
+MCS-7816-I4-IPC1,^HW Only MCS 7816-I4 Server,4014.00
+MCS-7845-H2,,0.00
+ME-3400-24TS-A,"^Cisco ME 3400 Switch - 24 10/100 + 2 SFP, AC PS",2073.14
+ME-3600X-24FS-M,ME3600X Ethernet Access Switch 24 GE SFP + 2 10GE SFP+,14196.76
+ME-FANTRAY=,Spare for ME-FANTRAY,514.39
+MEM-2900-2GB=,"^2GB DRAM (1 DIMM) for Cisco 2901, 2911, 2921 ISR, Spare",717.03
+MEM-4300-2G,,0.00
+MEM-4300-2G-NC,,0.00
+MEM-4300-4G,"4G DRAM (2G+2G) for Cisco ISR 4330, 4350",0.00
+MEM-4300-4G=,4G DRAM (1 DIMM) for Cisco ISR 4300 Spare,1203.53
+MEM-4300-4G=-NC,,0.00
+MEM-4300-4GU8G,"4G to 8G DRAM Upgrade (4G+4G) for Cisco ISR 4330,4350",1834.66
+MEM-4300-8G,"8G DRAM (4G+4G) for Cisco ISR 4330, 4350,",0.00
+MEM-4400-4G,4G DRAM (2G+2G) for Cisco ISR 4400,0.00
+MEM-4400-4G=,"4G DRAM (1 DIMM) for Cisco ISR 4400, Spare",1433.04
+MEM-4460-16G,16G DRAM (1 DIMM) for Cisco ISR 4461,2440.10
+MEM-4460-32G,32G DRAM (1 DIMM) for Cisco ISR 4460,4886.30
+MEM-4460-8G,8G DRAM (1 DIMM) for Cisco ISR 4460,0.00
+MEM-C6K-CPTFL512M,^Catalyst 6500 Sup720/Sup32 Compact Flash Mem 512MB,1189.07
+MEM-FLSH-4U16G,"4G to 16G eUSB Flash Memory Upgrade for Cisco ISR 4350, 4330",1834.66
+MEM-FLSH-4U8G,4G to 8G eUSB Flash Memory Upgrade for Cisco ISR 4300,1223.11
+MEM-FLSH-8GU32G,8G to 32G Flash Memory Upgrade for Cisco ISR 4460,1667.87
+MEM-NPE-G2-FLD256,"Cisco 7200 Compact Flash Disk for NPE-G2, 256 MB",0.00
+MEM-SD-1GB-RGD,^SD Flash for Cisco CGS2520,0.00
+MEM2851-512D=,^512MB DIMM DDR DRAM for the Cisco 2851,3637.10
+MGBSX1-1G-SFP,,0.00
+MR36-HW,Meraki MR36 Wi-Fi 6 Indoor AP,824.41
+MR45,,0.00
+MR86-HW,Meraki MR86 Wi-Fi 6 Outdoor AP,2996.60
+MS130-12X-HW,Meraki MS130-12X Cloud Mgd. 8GE + 4x(2.5GE) 240W PoE Switch,2857.72
+MS210-48FP-HW,Meraki MS210-48FP 1G L2 Cld-Mngd 48x GigE 740W PoE Switch,9158.69
+MS225-24P-HW,Meraki MS225-24P L2 Stck Cld-Mngd 24x GigE 370W PoE Switch,5799.35
+MS225-48FP-HW,Meraki MS225-48FP L2 Stck Cld-Mngd 48x GigE 740W PoE Switch,9257.67
+MS350-24P-HW,Meraki MS350-24P L3 Stck Cld-Mngd 24x GigE 370W PoE Switch,8843.04
+MS355-48X-HW,"Meraki MS355-L3 Stck Cld-Mngd 48GE, 16xmG UPOE Switch",23012.69
+MX84-HW,EOS Meraki MX84 Router/Security Appliance,2696.95
+MX95-HW,Meraki MX95 Router/Security Appliance,6109.41
+N10-E0060,^6-port 8Gb FC/Expansion module/UCS 6100 Series,3612.60
+N20-BBLKD,^UCS 2.5 inch HDD blanking panel,0.00
+N20-FAN5,Fan module for UCS 5108,0.00
+N2200-PAC-400W,"Nexus 400W AC Power Supply, Std airflow (port side exhaust)",0.00
+N2200-PAC-400W-B,"Nexus 400W Power Supply, Port side Intake",0.00
+N2200-PAC-400W-F,,0.00
+N2K-C2148T-1GE,"N2K 1GE FEX, 1PS, 1 Fan Module, 48x1G-BaseT+4x10GE(req SFP+)",0.00
+N2K-C2224TF-1GE,"^Nexus 2224TP with 4 FET (2 AC PS, 1 Fan (Std Airflow))",9560.36
+N2K-C2232-FAN,"N2200 10GE FEX Fan, Std airflow (port side exhaust)",0.00
+N2K-C2232PP-10GE,"N2K 10GE, 2 AC PS, 1 Fan (Std Air), 32x1/10GE+8x10GE",14208.19
+N2K-C2232TM-E-10GE,"Not for orderability - N2K 10GT, 32x1/10GT+8x10GSFP+",0.00
+N2K-C2248-FAN,^N2K-C2248 Series FEX Fan Module,0.00
+N2K-C2248-FAN-B,"^Nexus 2248TP/2224TP FEX FAN, Back to Front Airflow, Spare",0.00
+N2K-C2248TF-E,"^Nexus 2248TP-E with 8 FET, choice of airflow/power",20647.41
+N2K-C2248TP-1GE,"^N2K GE, 2 AC PS, 1 Fan (Std Air) , 48x100/1000-T+4x10GE",10755.41
+N2K-C2248TP-BUN,^Nexus 2248TP for N5K/N2K Bundle,0.00
+N2K-C2248TP-E,"^N2K-C2248TP-E-1GE (48x100/1000-T+4x10GE), airflow/PS option",15274.88
+N2K-C2248TP-E-1GE,"^N2K GE, 2PS, 1 Fan Module, 48x100/1000-T+4x10GE (req SFP+)",0.00
+N2K-C2248TPE-FA-B,"^Standard Airflow pack:N2K-C2248TP-E-1GE, 2 AC PS, 1Fan",0.00
+N2K-C2348TQ-10G-E,^Nexus 2300 Series 10GT FEX; 48x100M/1/10GT; 6x40G QSFP,0.00
+N2K-C2348TQ-10GE,Nexus 2300 Series 10GT FEX; 48x100M/1/10GT; 6x40G QSFP,0.00
+N2K-C2348TQ4F,Nexus 2348TQ with 2FET-40G and 8FET-10G,21547.73
+N3K-C3048-FAN,"^Nexus 3048 Fan Module, Port-side Exhaust",0.00
+N3K-C3048-FAN-B,"^Nexus 3048 Fan Module, Port-side intake",0.00
+N3K-C3048TP-1GE,^^Nexus 3048TP-1GE 1RU 48 x 10/100/1000 and 4 x 10GE ports,15704.09
+N3K-C3064-ACC-KIT,Nexus 3K/9K Fixed Accessory Kit,0.00
+N3K-C3064-FAN-B,"^Nexus 3064 Fan Module, Port side intake Airflow, Spare",0.00
+N3K-C3064PQ-10GX,"^Nexus 3064-X, 48 SFP+,  4 QSFP+ ports, with enh scale, low-l",0.00
+N3K-C3064TQ-10GT,"^Nexus 3064-T, 48 x 10GBase-T and  4 QSFP+ ports",0.00
+N3K-C3172PQ-XL,"^Nexus 3172PQ, 48 x SFP+ & 6 QSFP+ ports, extended memory",38482.19
+N3K-C3172TQ-10GT,^Nexus 3172T 48 x 1/10GBase-T and 6 QSFP+ ports,30851.84
+N3K-C3548P-10G,"^Nexus 3548, 48 SFP+ ports",0.00
+N3K-C3548P-10GX,"^Nexus 3548-X 48 SFP+ ports, Enhanced",32752.94
+N55-D160L3-V2,"^Nexus 5548 Layer 3 Daughter Card, Version 2",5195.85
+N55-DL2,^Nexus 5548 Layer 2 Daughter Card,0.00
+N55-M16P,,6650.69
+N55-M16UP,^Nexus 5500 Unified Mod 16p 10GE Eth/FCoE OR 16p 8/4/2/1G FC,6650.69
+N55-M4Q,^Nexus 5500 Module 4 ports QSFP+,8313.36
+N55-PAC-1100W,"^Nexus 5500 PS, 1100W, Front to Back Airflow",519.59
+N55-PAC-1100W-B,^Nexus 5500 1100W AC Power Supply with Back to Front Airflow,519.59
+N55-PAC-750W,"^Nexus 5500 PS, 750W, Front to Back Airflow",0.00
+N5548-ACC-KIT=,^Nexus 5548 Chassis Accessory Kit,103.92
+N5548P-FAN(=),,0.00
+N5696-M12Q,^Nexus 5696Q Chassis  Module 12Q 40GE Ethernet/FCoE,17279.12
+N5K-C5010P-BF,N5000 1RU Chassis no PS 2 Fan Modules 20 ports (req SFP+),17925.68
+N5K-C5020P-BF,N5000 2RU Chassis no PS 5 Fan Modules 40 ports (req SFP+),35851.37
+N5K-C5548UP-FA,"^Nexus 5548 UP Chassis, 32 10GbE Ports, 2 PS, 2 Fans",33461.27
+N5K-C5596UP-FA,"^Nexus 5596UP 2RU Chassis, 2PS, 4 Fans, 48 Fixed 10GE Ports",47801.82
+N5K-C5624Q,"^Nexus 5624Q VXLAN 1RU Chassis, 12x40G QSFP+",28663.83
+N5K-C5672UP,"^Nexus 5672UP 1RU, 32x10G SFP+, 16pxUP SFP+,  6x40G QSFP+",52861.26
+N5K-PAC-550W,"^Nexus 5010 PSU module, 100-240VAC 550W",779.38
+N5K-PAC-750W,"Nexus 5020 PSU module, 100-240VAC 750W",1481.07
+N6K-C6001-FAN-F,^Nexus 6001 Fan for Port Side exhaust (Front to Back) airflow,0.00
+N77-AC-3KW,^Nexus 7700 - 3.0KW AC Power Supply Module (Cable Included),4967.75
+N77-C7706,"^Nexus 7700 6 Slot Chassis, No Power Supplies, Fans included",25549.03
+N77-C7706-FAB-2,^Nexus 7700 - 6 Slot Chassis 220Gbps/Slot Fabric Module,14620.09
+N77-C7706-FAN,^Nexus 7700 6 slot chassis Fan Tray,0.00
+N77-F324FQ-25,^Nexus 7700 F3-Series 24 Port 40GbE (QSFP),80406.81
+N77-F348XP-23,^Nexus 7700 F3-Series 48 Port 1/10GbE (SFP/SFP+),64325.66
+N77-M312CQ-26L,^Nexus 7700 M3-Series 12 Port 100GE,168123.15
+N77-SUP2E,^Nexus 7700 - Supervisor 2 Enhanced,58478.26
+N7K-AC-6.0KW,^Nexus 7000 - 6.0KW AC Power Supply Module,7405.33
+N7K-AC-7.5KW-US,^Nexus 7000 - 7.5KW AC Power Supply Module US (cable included,9256.66
+N7K-C7004-FAN,^Nexus 7000 - 4 Slot Fan,0.00
+N7K-C7009-FAB-2,^Nexus 7000 - 9 Slot Chassis - 110Gbps/Slot Fabric Module,21929.05
+N7K-C7009-FAN,^Nexus 7000 - 9 Slot Fan,0.00
+N7K-C7010,"^10 Slot Chassis, No Power Supplies, Fans Included",35483.90
+N7K-C7010-FAB-1,^Nexus 7000 - 10 Slot Chassis - 46Gbps/Slot Fabric Module,6235.02
+N7K-C7010-FAB-2,^Nexus 7000 - 10 Slot Chassis - 110Gbps/Slot Fabric Module,22915.31
+N7K-C7010-FAN-F,^Nexus 7000 - 10 Slot Fabric Fan,1604.49
+N7K-C7010-FAN-S,^Nexus 7000 - 10 Slot System Fan,4319.78
+N7K-C7018,"^18 Slot Chassis, No Power Supplies, Fans Included",53225.84
+N7K-C7018-FAB-1,^Nexus 7000 - 18 Slot Chassis - 46Gbps/Slot Fabric Module,6235.02
+N7K-C7018-FAN,^Nexus 7000 - 18 Slot Fan,0.00
+N7K-CLK-BLANK,^Nexus 7000 - Network Clock Module Blank,0.00
+N7K-F248XP-25E,,52582.00
+N7K-F248XT-25E,^Nexus 7000 F2-Series 48 Port 1/10GBase-T (RJ-45) Enhanced,73096.81
+N7K-F312FQ-25,^Nexus 7000 F3-Series 12 Port 40GbE (QSFP),65787.13
+N7K-F348XP-25,^Nexus 7000 F3-Series 48 Port 10GbE (SFP+),65787.13
+N7K-M108X2-12L,,52582.00
+N7K-M132XP-12,,72741.90
+N7K-M132XP-12L,,83653.19
+N7K-M148GS-11L,,32266.23
+N7K-M148GT-11,"^Nexus 7000 - 48 Port 10/100/1000, RJ-45",15587.55
+N7K-M148GT-11L,^Nexus 7000 - 48 Port 10/100/1000 Module with XL option,17925.68
+N7K-M206FQ-23L,^Nexus 7000 M2-Series 6 Port 40GbE with XL Option (req. QSFP),95603.64
+N7K-M224XP-23L,^Nexus 7000 M2-Series 24 Port 10GE with XL Option (req. SFP+),95603.64
+N7K-MODULE-BLANK,^Nexus 7000 - I/O Module Blank Slot Cover,0.00
+N7K-SUP1,,25979.25
+N7K-SUP2E,"^Nexus 7000 - Supervisor 2 Enhanced,Includes 8GB USB Flash",65787.13
+N93-LAN1K9,LAN Enterprise License for Nexus 9300 Platform,16677.47
+N9K-C92160YC-X,^Nexus 9K Fixed with 48p 10G SFP+ and 6p 40G OR 4p 100G,29868.11
+N9K-C92348GC-X,"Nexus 9200 with 48p 100M/1GT, 4p 10/25G & 2p 40/100G QSFP28",11352.93
+N9K-C93108TC-EX,^Nexus 9300 with 48p 10G BASE-T and 6p 100G QSFP28,33941.11
+N9K-C93108TC-FX,"^Nexus 9300 with 48p 10G-T, 6p 100G QSFP28",40527.63
+N9K-C93108TC-FX3P,"Nexus 9300 48x 100M/1/2.5/5/10GT, 6x 100G Switch",37410.12
+N9K-C93120TX,Nexus 9300 with 96p 1/10G-T and 6p 40G QSFP,29096.76
+N9K-C93180LC-EX,"^Nexus 9300 Series, Upto 32p 40/50G OR 18p 100G",33773.03
+N9K-C93180YC-EX,Nexus 9300 with 48p 10/25G SFP+ and 6p 100G QSFP28,40601.00
+N9K-C93180YC-FX,"^Nexus 9300 with 48p 1/10/25G, 6p 40/100G, MACsec",36370.95
+N9K-C93180YC-FX3,"Nexus 9300 48p 1/10/25G, 6p 40/100G, MACsec,SyncE",31175.10
+N9K-C93240YC-FX2,Nexus 9300 with 48p 10/25G SFP+ and 12p 100G QSFP28,38507.73
+N9K-C9332C,"^Nexus 9K ACI & NX-OS Spine, 32p 40/100G & 2p 10G",53141.07
+N9K-C9332PQ,"Nexus 9300 Series, 32p 40G QSFP+",33773.03
+N9K-C9336C-FX2,"Nexus 9300 Series, 36p 40/100G QSFP28",40112.22
+N9K-C9348GC-FXP,"Nexus 9300 with 48p 100M/1GT, 4p 10/25G & 2p 40/100G QSFP28",18141.22
+N9K-C93600CD-GX,"Nexus 9300 Series, 28p 100G and 8p 400G Switch",49368.89
+N9K-C9364C,"^Nexus 9K ACI & NX-OS Spine, 64p 40/100G QSFP28",91416.22
+N9K-C9372PX,^^^Nexus 9300 with 48p 10G SFP+ and 6p 40G QSFP+,0.00
+N9K-C9372PX-E,Nexus 9300 with 48p 10G SFP+ and 6p 40G QSFP+,33461.27
+N9K-C9372TX,^^^Nexus 9300 with 48p 1/10G-T and 6p 40G QSFP+,0.00
+N9K-C9396PX,^^^Nexus 9300 48p 1/10G SFP+ & additional uplink module req.,0.00
+N9K-C9504,Nexus 9504 Chassis with 4 linecard slots,18604.82
+N9K-C9504-FM,^Fabric Module for Nexus 9504 chassis,17279.12
+N9K-C9504-RMK=,Nexus 9504 Rack Mount Kit,185.14
+N9K-C9508,Nexus 9508 Chassis with 8 linecard slots,108179.79
+N9K-C9508-FM,^Fabric Module for Nexus 9508 chassis,27152.89
+N9K-C9508-FM-E,"Fabric Module for N9508 with 100G support, ACI and NX-OS",32398.34
+N9K-M12PQ,,9560.36
+N9K-M6PQ,,4156.68
+N9K-PAC-650W,"^Nexus 9300 650W AC PS, Port-side Intake",0.00
+N9K-PAC-650W-B,"^Nexus 9300 650W AC PS, Port-side Exhaust",0.00
+N9K-SUP-B,^Supervisor B for Nexus 9500,33357.36
+N9K-X9432PQ,"^Nexus 9500 linecard, 32p QSFP",48840.99
+N9K-X9464PX,"^Nexus 9500 linecard, 48p 1/10G SFP+ & 4p QSFP",31175.10
+N9K-X9464TX,"Nexus 9500 linecard, 48p 1/10G-T & 4p QSFP",15587.55
+N9K-X9564PX,"^Nexus 9500 linecard, VxLAN Routing, 48p 1/10G SFP+ & 4p QSFP",53777.05
+N9K-X9564TX,"Nexus 9500 linecard, VxLAN Routing, 48p 1/10G-T & 4p QSFP",26888.52
+N9K-X9636PQ,"^Nexus 9500 linecard, Non Blocking 36p 40G QSFP",53777.05
+N9K-X9736C-EX,^Nexus 9500 36p 100G NX-OS Agg & Spine line card,81055.26
+NCS-5501,NCS5501 Fixed 48x10G and 6x100G chassis,377433.10
+NIM-2FXS,"^^^2-Port Network Interface Module - FXS, FXS-E and DID",519.59
+NIM-2FXS/4FXO,^^^2-Port FXS/FXS-E/DID and 4-Port FXO Network Interface Mod,1454.84
+NIM-4FXS,"^^^4-Port Network Interface Module - FXS, FXS-E and DID",1039.17
+NIM-4G-LTE-VZ,4G LTE NIM for Verizon,1506.80
+NM-1A-T3/E3,^1-Port T3/E3 ATM network Module,7378.11
+NM-1HSSI,^Single port HSSI network module,5017.50
+NM-1T3/E3,^One port T3/E3 network module,9716.24
+NM-1V,^One-slot Voice/fax Network Module,602.10
+NM-2W,,1558.76
+NM-32A,^32 port Asynchronous Module,4780.18
+NM-4T,^4-Port Serial Network Module,3117.51
+NM-BLANK-PANEL=,^Blank Network Module Panel,51.96
+NM-ESW-16,,0.00
+NM-HD-2V,^Two-slot IP Communications Voice/Fax Network Module,1143.09
+NM-HD-2VE,^Two-slot IP Communications Enhanced Voice/Fax Network Module,2743.41
+NM-HDA-4FXS,^High density analog voice/fax network module with 4 FXS,1806.30
+NM-HDV2-2T1/E1,^IP Communications High-Density Digital Voice NM with 2 T1/E1,3637.10
+NPE-400,,7793.78
+NPE-G1,,15587.55
+NPE-G2,,19744.23
+NXA-FAN30CFM-F,,0.00
+NXA-PAC-1100W,"^Nexus 1100W Platinum PS, Port side Exhaust airflow",0.00
+NXA-PAC-1100W-B,"^Nexus 1100W Platinum PS, Port side intake airflow",0.00
+P-LTE-EA,,0.00
+PA-2FE-TX,^2-Port Fast Ethernet 100Base TX Port Adapter,3948.85
+PA-2T3+,^2 Port T3 Serial Port Adapter Enhanced,12989.63
+PA-4R-DTR,"^Port Adapter:4-Port Dedicated Token Ring, 4/16Mbps, HDX/FDX",6322.05
+PA-8T-V35,"^8-Port Serial, V.35 Port Adapter",8313.36
+PA-FE-TX,^1-Port Fast Ethernet 100BaseTx Port Adapter,2508.75
+PA-GE,^Gigabit Ethernet Port Adapter,6235.02
+PA-MC-2T3+,^2 port multichannel T3 port adapter,32312.70
+PA-MC-8TE1+,^8 port multichannel T1/E1 8PRI port adapter,12054.37
+PA-POS-1OC3,^1 Port Packet/SONET OC3c/STM1 Port Adapter,7170.27
+PA-POS-OC3SMI,^1-Port Packet/SONET OC3c/STM1 Singlemode (IR) Port Adapter,9232.20
+PA-T3,^1 Port T3 Serial Port Adapter with T3 DSUs,11038.50
+PA-T3+,1 Port T3 Serial Port Adapter Enhanced,8832.95
+PA100-NA,^Power Supply for Cisco SPA VoIP Products - 5V/2A (NA),18.33
+PIX-501-BUN-K9,"^PIX 501-10 3DES/AES Bundle (Chassis, SW, 10 Users, 3DES/AES)",597.08
+PIX-515,^PIX 515 Chassis only,2508.75
+PIX-525,"^PIX 525 Chassis (Chassis, Software, 2 FE Ports)",4014.00
+PVDM2-32,^32-Channel Packet Voice/Fax DSP Module,1662.67
+PVDM2-48,^48-Channel Packet Voice/Fax DSP Module,2494.01
+PVDM2-64,^64-Channel Packet Voice/Fax DSP Module,3325.34
+PVDM2-8,^8-Channel Packet Voice/Fax DSP Module,415.67
+PVDM3-16,16-channel high-density voice DSP module,831.34
+PVDM3-192,192-channel high-density voice DSP module,8936.86
+PVDM3-32,32-channel high-density voice DSP module,1662.67
+PWR-125W-AC,^Power Supply 125 Watt AC,0.00
+PWR-1941-POE,^Cisco 1941 AC Power Supply with Power Over Ethernet,244.62
+PWR-2700-AC,^2700W AC power supply for CISCO7606,3117.51
+PWR-2700-AC/4,^2700W AC Power Supply for Cisco 7604/6504-E,3117.51
+PWR-2821-51-AC,^Cisco 2821/51 AC power supply,259.79
+PWR-2921-51-AC,^Cisco 2921/2951 AC Power Supply,0.00
+PWR-3900-AC,^Cisco 3925/3945 AC Power Supply,0.00
+PWR-3900-DC,^Cisco 3925/3945 DC Power Supply,1467.72
+PWR-7200-AC=,Cisco 7200 AC Power Supply With United States Cord,3117.51
+PWR-7201-AC,Cisco 7201 AC Power Supply option System,0.00
+PWR-7513-AC,,0.00
+PWR-7845-H2=,Spare Power Supply for MCS-7845-H2 Server,0.00
+PWR-C1-1100WAC=,^1100W AC Config 1 Power Supply,2409.08
+PWR-C1-350WAC,^350W AC Config 1 Power Supply,0.00
+PWR-C1-440WDC,^440W DC Config 1 Power Supply,611.55
+PWR-C1-715WAC,^715W AC Config 1 Power Supply,0.00
+PWR-C2- BLANK,,0.00
+PWR-C2-1025WAC,^1025W AC Config 2 Power Supply,1773.50
+PWR-C2-250WAC,^250W AC Config 2 Power Supply,550.40
+PWR-C2-640WAC,^640W AC Config 2 Power Supply,1161.95
+PWR-C2-640WDC,^640W DC Config 2 Power Supply,550.40
+PWR-C2-BLANK,Config 2 Power Supply Blank,0.00
+PWR-C3-750WAC-R,^750W AC Config 3 Power Supply front to back cooling,1834.66
+PWR-C45-1000AC,^Catalyst 4500 1000W AC Power Supply (Data Only),1434.05
+PWR-C45-1300ACV,^Catalyst 4500 1300W AC Power Supply (Data and PoE),1434.05
+PWR-C45-2800ACV,^Catalyst 4500 2800W AC Power Supply (Data and PoE),2504.40
+PWR-C45-4200ACV,^Catalyst 4500 4200W AC dual input Power Supply (Data + PoE),3761.80
+PWR-C45-6000ACV,^Catalyst 4500 6000W AC dual input Power Supply (Data + PoE),5019.19
+PWR-C45-9000ACV,^Catalyst 4500E 9000W AC triple input Power Supply (Data + Po,7523.59
+PWR-C49-300AC,^Catalyst 4948 300-Watt AC Power Supply,519.59
+PWR-C49E-300AC-R=,^Catalyst 4948E 300WAC power supply,597.52
+PWR-C49M-1000AC,"^4900M AC power supply, 1000 watts",1195.05
+PWR-C5-125WAC,125W AC Config 5 Power Supply,0.00
+PWR-C5-1KWAC,1KW AC Config 5 Power Supply,0.00
+PWR-C5-600WAC,600W AC Config 5 Power Supply,0.00
+PWR-C6-125WAC,125W AC Config 6 Power Supply,0.00
+PWR2-20W-AC,^C819 20W AC power supply with WiFi,0.00
+PWR675-AC-RPS-N1,,0.00

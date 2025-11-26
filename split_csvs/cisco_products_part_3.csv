@@ -1,0 +1,457 @@
+Name,Internal Reference,Sales Description
+HS-W-322-C-USB,HS-W-322-C-USB,Cisco Headset 322 - Headset - on-ear - wired - USB-A - carbon black
+HWIC-1ADSL,HWIC-1ADSL,1-port ADSLoPOTS HWIC
+HWIC-1CE1T1-PRI,HWIC-1CE1T1-PRI,"High-Speed Channelized T1/E1 and ISDN PRI - ISDN terminal adapter
+"
+HWIC-1DSU-T1,HWIC-1DSU-T1,1-Port T1/Fractional T1 DSU/CSU WAN
+HWIC-1FE,HWIC-1FE,1-port 10/100 Routed Port HWIC
+HWIC-1GE-SFP,HWIC-1GE-SFP,GigE High Speed WIC With One SFP
+HWIC-1T,HWIC-1T,1-Port Serial WAN Interface Card
+HWIC-2FE,HWIC-2FE,Two 10/100 routed port HWIC
+HWIC-2T,HWIC-2T,2-Port Serial WAN Interface Card
+HWIC-3G-CDMA=,HWIC-3G-CDMA=,3G HWIC Generic EVDO Rev
+HWIC-4ESW,HWIC-4ESW,Four port 10/100 Ethernet switch
+HWIC-4T,HWIC-4T,4-Port Serial HWIC
+HWIC-4T1/E1,HWIC-4T1/E1,4 port clear channel T1/E1 HWIC
+HX220C-M4S,,HYPERFLEX SYSTEM
+HXAF240C-BZL-M4SX,,CISCO SECURITY BEZEL
+HXAF240C-M4SX,,CISCO HX240C M4 ALL-FLASH HYPERFLE
+HX-CPU-E52609E,,CISCO PROCESSOR
+IE-1000-4P2S-LM,,"Cisco IE-1000 GUI Based L2 POE Swith, 2G SFP - Wired - Networking / Ports Qty: 6"
+IE-1000-4T1T-LM,,IE1000 With 4 FE Copper ports and 1 FE Copper Uplinks
+IE-1000-6T2T-LM,,Cisco IE-1000 with 6 FE Copper Ports and 2 FE Copper Uplinks
+IE-1000-8P2S-LM,,IE1000 with 8 FE Copper POE+ Ports and 2 GE SFP Uplinks
+IE-2000-16PTC-G-E,,Cisco Industrial Ethernet 2000 Series - Switch - managed - 16 x 10/100 (PoE+) + 2 x combo Gigabit SFP - DIN rail mountable - PoE+
+IE-2000-16TC-G-E,,Cisco Industrial Ethernet 2000 Series - Switch - managed - 16 x 10/100 + 2 x combo Gigabit SFP + 2 x Fast Ethernet SFP - DIN rail mountable
+IE-2000-16TC-L,,CISCO INDUSTRIAL ETHERNET 2000 SERI
+IE-2000-4TS-G-B,,CISCO INDUSTRIAL ETHERNET 2000
+IE-2000-8TC-B,,CISCO INDUSTRIAL ETHERNET 2000
+IE-2000-8TC-G-B,,CISCO INDUSTRIAL ETHERNET 2000
+IE-2000-8TC-G-E,IE-2000-8TC-G-E,Switch - managed - 8 x 10/100 + 2 x combo Gigabit SFP - DIN rail mountable
+IE-2000-8TC-G-N,IE-2000-8TC-G-N,Cisco Industrial Ethernet 2000 Series - Switch - managed - 8 x 10/100 + 2 x combo Gigabit SFP - DIN rail mountable
+IE-3000-4TC,,CISCO IE 3000 SWITCH 4 10/100 2SFP
+IE-3000-8TC,,CISCO 3000-8TC INDUSTRIAL ETHERNET
+IE-3000-8TC-E,,IE 3000 8-PORT BASE SWITCH W/ LAYER
+IE-3100-18T2C-E,,Cisco Catalyst IE3100 Rugged Series - Network Essentials - switch - managed - 18 x 10/100/1000 + 2 x combo Gigabit - DIN rail mountable
+IE-3200-8P2S-E,IE-3200-8P2S-E,Cisco Catalyst IE3200 Rugged Series - Network Essentials - switch - managed - 8 x 10/100/1000 (PoE+) + 2 x Gigabit SFP - DIN rail mountable - PoE+ (240 W) - DC power
+IE-3300-8P2S-A,,Cisco Catalyst IE3300 Rugged Series - Network Advantage - switch - 10 ports - managed
+IE-3300-8P2S-E,,Cisco Catalyst IE3300 Rugged Series - Switch - managed - 10 x 10/100/1000 (8 PoE+) + 2 x SFP - DIN rail mountable - PoE+ (360 W) - DC power
+IE-3300-8T2S-A,IE-3300-8T2S-A,"Cisco Catalyst IE3300 Rugged Series,10/100/1000 PoE+, 100/1000 SFP ports"
+IE-3300-8T2S-E,,Cisco Catalyst IE3300 Rugged Series - Network Essentials - switch - managed - 10 x 10/100/1000 + 2 x SFP - DIN rail mountable - DC power
+IE-3300-8T2X-A,IE-3300-8T2X-A,"Cisco Catalyst IE3300 w/ 8 GE Copper & 2 10G SFP, Modular"
+IE-3400-8P2S-A,IE-3400-8P2S-A,Cisco Catalyst IE3400 Rugged Series - Network Advantage - switch - managed - 8 x 10/100/1000 + 2 x Gigabit SFP - DIN rail mountable - DC power
+IE-4000-4GS8GP4G-E,,Cisco Industrial Ethernet 4000 Series - Switch - managed - 4 x Gigabit SFP + 8 x 10/100/1000 (PoE+) + 4 x combo Gigabit SFP - DIN rail mountable - PoE+ - DC power
+IE-4010-16S12P,IE-4010-16S12P,Cisco Industrial Ethernet 4010 Series - Switch - managed - 12 x 10/100/1000 (PoE+) + 4 x 10/100/1000/SFP (uplink) + 12 x 10/100/1000/SFP - DIN rail mountable
+IE-4010-4S24P,,Cisco Industrial Ethernet 4010 Series - Switch - managed - 24 x 10/100/1000 (PoE+) + 4 x 10/100/1000/SFP (uplink) - DIN rail mountable
+IE-5000-12S12P-10G,IE-5000-12S12P-10G,Switch - managed - 4 x 1 Gigabit / 10 Gigabit SFP+ + 12 x Fast Ethernet/Gigabit SFP + 12 x 10/100/1000 (PoE+) - rack-mountable - PoE+
+IE-5000-16S12P,,"IE5000 with 12GE Copper PoE+, 12FE/GE SFP and 4 1G SFP uplinks"
+IEM-3000-4PC,,CISCO 4PT POE/POE+ 10/100 FOR IE-
+IEM-3000-8TM,,CISCO IE 3000 EXPANSION MODULE
+IEM3300-14T2S,IEM3300-14T2S,Cisco Catalyst - Expansion module - Gigabit Ethernet x 14 + SFP (mini-GBIC) x 2 - for Catalyst IE3300 Rugged Series
+IEM-3300-16P,,CISCO CATALYST - EXPANSION MODULE
+IEM-3300-16T,,Cisco Catalyst - Expansion module - Gigabit Ethernet x 16 - for Catalyst IE3300 Rugged Series
+IEM-3300-8P,,Cisco Catalyst - Expansion module - Gigabit Ethernet (PoE+) x 8
+IEM-3300-8S,IEM-3300-8S,Cisco Catalyst IE3300 Rugged 8 Port SFP Fiber Exp Module
+IEM-3300-8T,,CISCO CATALYST IE3300 RUGGED SERIES
+IEM-3400-8S,IEM-3400-8S,Cisco Catalyst IE3400 Rugged Series Advanced Expansion Module - Expansion module - Gigabit Ethernet x 8
+IOT-ACCPMKHZM,IOT-ACCPMKHZM,"IW6300 Pole/Wall Mount Kit, Stainless Steel (wet climates)"
+IPS-4240-K9,,IPS 4240 Appliance Sensor
+IR1101-K9,,Cisco Wireless Industrial Integrated Services Router
+IR829-2LTE-EA-BK9,IR829-2LTE-EA-BK9,"829 Industrial ISR, LTE multimode US, 802.11n FCC"
+IR829-PWR125W-AC,IR829-PWR125W-AC,PWRSPLY AC/DC for IR829
+IRM-1100-SP,IRM-1100-SP,Cisco - Expansion module - plug-in module
+ISR-1100-POE4,,CISCO - POE INJECTOR (INTERNAL)
+ISR4221/K9,,CISCO ISR 4221 ROUTER
+ISR4321-AX/K9,,CISCO INTEGRATED SERVICES ROUTER
+ISR4321-K9,ISR4321-K9,"Cisco ISR 4321 (2GE,2NIM,4G FLASH,4G DRAM,IPB)"
+ISR4321/K9,,Cisco Integrated Services Router 4321 - Router - GigE - WAN ports: 2 - rack-mountable
+ISR4321-SEC/K9,,Cisco ISR 4321 - Security Bundle
+ISR4321-V/K9,,ISR4321 UNIFIED COMMUNICATIONS
+ISR4331-AX/K9,,"CISCO ISR 4331 AX BUNDLE W/ APP,SEC"
+ISR4331-K9,,Cisco Integrated Services Router 4331 - Router - GigE - WAN ports: 3 - rack-mountable
+ISR4331/K9,,Cisco Integrated Services Router 4331 - Router - GigE - WAN ports: 3 - rack-mountable
+ISR4331-SEC/K9,,ISR 4331 SECURITY BUNDLE
+ISR4331-V/K9,,"Cisco ISR 4331 UC Bundle, PVDM4-32, UC License"
+ISR4331-VSEC/K9,,"Cisco ISR 4331 Router Bundle with UC, Sec Lic and PVDM4-32"
+ISR4351-AX/K9,,CISCO ISR 4351 - APPLICATION
+ISR4351-AXV/K9,ISR4351-AXV/K9,"Cisco ISR 4321 AXV Bundle, w/APP, SEC, UC License - 2 Ports - Management Port - 4.0 - Gigabit Ethernet - 1U - Rack-mountable, Wall Mountable"
+ISR4351/K9,,CISCO 4351 ROUTER
+ISR4351-SEC/K9,,CISCO ISR 4351 SEC BUNDLE W/ SEC
+ISR4351-V/K9,,CISCO INTEGRATED SERVICES ROUTER
+ISR4351-VSEC/K9,,CISCO ISR 4351 BUNDLE WITH UC
+ISR4431-AX/K9,,CISCO INTEGRATED SERVICES ROUTER
+ISR4431/K9,,Cisco Integrated Services Router 4431 - Router - GigE - WAN ports: 4 - rack-mountable
+ISR4431-SEC/K9,,CISCO ISR4431 ROUTER W/SECURITY
+ISR4431-V/K9,,"Cisco ISR 4431 UC Bundle, PVDM4-64, UC License"
+ISR4451-X/K9,,Cisco 4451 - Intergrated Service Router
+ISR4451-X-SEC/K9,ISR4451-X-SEC/K9,Cisco 4451-X Integrated Services Router Security Bundle - Router - GigE - rack-mountable
+ISR4451-X-V/K9,,Cisco 4451-X Integrated Services Router Voice and Video Bundle - Router - GigE - rack-mountable
+ISR4461/K9,ISR4461/K9,Cisco 4461 Router - ISDN - 4 Ports - Management Port - 11 - 10 Gigabit Ethernet - 3U - Rack-mountable
+IW3702-4E-B-K9,,"INDUSTRIAL WIRELESS AP 3702, 4 RF"
+IW-6300H-AC-B-K9,IW-6300H-AC-B-K9,"Industrial Wireless Access Point 6300 - Gigabit Ethernet - Compliant 802.11 a/b/g/n/ac - 2.4GHz,5GHz"
+KIT-MNTG-09=,,Mounting Kit For
+L-CP-E2M-88XX-CNV,L-CP-E2M-88XX-CNV,CONVERT 8800 SERIES ENTERPRISE PHONES TO MPP FIRMWARE
+L-FPR1000-ASA,L-FPR1000-ASA,Cisco Firepower 1000 Standard ASA License
+LTE-ANTM-D,,4G LTE ARTICULATING DIPOLE ANTENNA
+MA-ANT-25,MA-ANT-25,"Cisco Meraki Dual-Band Patch Antenna (8/6.5 dBi Gain) - Antenna - 8 dBi, 6.5 dBi - directional - outdoor, wall-mountable, pole mount, indoor - for Cisco Meraki MR62, MR66, MR72, MR74, MR84.  "
+MA-CBL-40G-50CM,,Cisco Meraki - Stacking cable - QSFP to QSFP - 1.6 ft
+MA-PWR-250WAC,MA-PWR-250WAC,Cisco Meraki - Power adapter - 250 Watt
+MA-QSFP-40G-SR-BD,MA-QSFP-40G-SR-BD,Cisco Meraki - QSFP transceiver module - 40 Gigabit LAN - 40GBASE-SR - LC multi-mode
+MA-SFP-10GB-LR,,Meraki 10G Base LR Single-Mode - Transceiver - SFP+ - 10Gbps - Gigabit Ethernet - 10Km
+MA-SFP-1GB-LX10,,Cisco Meraki 1000Base LX10 Single-Mode
+MA-SFP-1GB-TX,,Cisco Meraki - SFP (mini-GBIC) transceiver module - GigE - 1000Base-TX
+M-ASR1001X-16GB,,Cisco ASR 1001-X Memory Upgrade 2x8GB
+MCS-7816-I4-IPC1,,HW Only MCS 7816-I4 Server
+MCS-7845-H2,,MEDIA CONVERGENCE SERVER
+ME-3400-24TS-A,ME-3400-24TS-A,Cisco ME 3400 Switch - 24 10/100 +
+ME-3600X-24FS-M,,ME3600X CARRIER ETHERNET SWITCH
+ME-FANTRAY=,,CISCO ME-FANTRAY= FAN TRAY - FOR M
+MEM2851-512D=,,512MB DIMM DDR DRAM for the Cisco
+MEM-2900-2GB=,,"2GB DRAM (1 DIMM) for Cisco 2901,"
+MEM-4300-2G,,CISCO - MEMORY - 2 GB - DIMM
+MEM-4300-2G-NC,,Cisco compatible 2G DRAM (1 x 2G) for Cisco ISR 4300
+MEM-4300-4G,,4G DRAM (2G+2G) 1600 FOR CISCO ISR 4300
+MEM-4300-4G=,,4G DRAM (1 x 4G) 1600 for Cisco ISR 4300
+MEM-4300-4G=-NC,,Cisco Compatible 4G DRAM (1 x 4G) for Cisco ISR 4300
+MEM-4300-4GU8G,,"4G to 8G DRAM Upgrade (4G+4G) for Cisco ISR 4330,4350"
+MEM-4300-8G,,CISCO COMPAT. 4300-8G DRAM (1 DIMM)
+MEM-4400-4G,,4G DRAM (2G+2G) 1333 for Cisco 4400 series ISR
+MEM-4400-4G=,,"4G DRAM (1x4G) 1333 for Cisco 4400 series ISR
+"
+MEM-4460-16G,MEM-4460-16G,Cisco - DDR3 - module - 16 GB - DIMM 240-pin - unbuffered - ECC - for Integrated Services Router 4461
+MEM-4460-32G,MEM-4460-32G,Cisco - DDR3 - module - 32 GB - DIMM 240-pin - unbuffered - ECC
+MEM-4460-8G,,8G DRAM 1 DIMM FOR CISCO ISR 4460
+MEM-C6K-CPTFL512M,MEM-C6K-CPTFL512M,Catalyst 6500 Sup720/Sup32 Compact Flash Mem 512MB
+MEM-FLSH-4U16G,,4G TO 16G EUSB FLASH MEMORY UPGRADE
+MEM-FLSH-4U8G,,CISCO UPGRADE FROM 4GB TO 8GB -
+MEM-FLSH-8GU32G,MEM-FLSH-8GU32G,Cisco upgrade from 8GB to 32GB - Flash memory card - 32 GB
+MEM-NPE-G2-FLD256,,Cisco 7200 Compact Flash Disk for
+MEM-SD-1GB-RGD,,CISCO - FLASH MEMORY CARD - 1 GB -D
+MGBSX1-1G-SFP,,CISCO MGBSX1 GIGABIT SX MINI-GBIC R
+MR36-HW,MR36-HW,"Cisco Meraki MR36 Wi-Fi 6 Indoor AP wireless,1x 10/100/1000 BASE-T Ethernet (RJ45) , 2.4GHZ 5GHZ, support 802.11b/g/n/ax 802.11a/n/ac 802.3af"
+MR45,MR45,"Wireless access point - Wi-Fi 6 - 2.4 GHz, 5 GHz - DC power - cloud-managed"
+MR86-HW,MR86-HW,Cisco Meraki MR86 - wireless access point - Wi-Fi 6 - cloud-managed
+MS130-12X-HW,,"Cisco Meraki MS130-12X - Switch - managed - 8 x 10/100/1000Base-T + 2 x 2.5GBase-T + 4 x 10Gb Ethernet SFP+ - desktop, wall-mountable - PoE+ (240 W)"
+MS210-48FP-HW,MS210-48FP-HW,"Meraki MS210-48FP Ethernet Switch - 48 Ports - Manageable - 3 Layer Supported - Modular - 4 SFP Slots - 882 W Power Consumption - Twisted Pair, Optical Fiber - 1U High - Rack-mountable"
+MS225-24P-HW,MS225-24P-HW,"Cisco Meraki Cloud Managed Switch, 24 Gigabit Ethernet Ports, 4 SFP+ Uplinks, PoE"
+MS225-48FP-HW,,Cisco Meraki Cloud Managed MS225-48FP - Switch - managed - 48 x 10/100/1000 (PoE+) + 4 x 10 Gigabit SFP+ (uplink) - rack-mountable - PoE+ (740 W)
+MS350-24P-HW,MS350-24P-HW,"Cisco Meraki Cloud Managed MS350-24P - Switch - L3 - managed - 24 x 10/100/1000 (PoE+) + 4 x 10 Gigabit SFP+ (uplink) - desktop, rack-mountable - PoE+ (370 W)"
+MS355-48X-HW,MS355-48X-HW,"Cisco Meraki Cloud Managed MS355-48X - Switch - L3 - managed - 16 x 1/2.5/5/10GBase-T + 32 x 1000Base-T + 4 x 10 Gigabit SFP+ + 2 x 40 Gigabit QSFP+ - desktop, rack-mountable - UPOE"
+MX84-HW,MX84-HW,Cisco Meraki MX84 8 Port/2 SFP port Cloud Managed Security Appliance
+MX95-HW,,Cisco Meraki MX95 - Security appliance - GigE - 1U - rack-mountable
+N10-E0060,N10-E0060,6-PORT 8GB FC/EXPANSION MODULE
+N20-BBLKD,,CISCO HDD FILLER PANEL
+N20-FAN5,N20-FAN5,UCS 5108 BLADE CHASSIS FAN MODULE
+N2200-PAC-400W,N2200-PAC-400W,CISCO N2200-PAC-400W= AC POWER
+N2200-PAC-400W-B,N2200-PAC-400W-B,N2K/N3K AC POWER SUPPLY
+N2200-PAC-400W-F,N2200-PAC-400W-F,N2K/N3K AC POWER SUPPLY
+N2K-C2148T-1GE,N2K-C2148T-1GE,CISCO NEXUS 2148T FABRIC EXTENDER
+N2K-C2224TF-1GE,N2K-C2224TF-1GE,NEXUS 2224TP WITH 4 FET
+N2K-C2232-FAN,N2K-C2232-FAN,CISCO - FAN UNIT - FOR NEXUS
+N2K-C2232PP-10GE,N2K-C2232PP-10GE,NEXUS 2232PP 10GE FABRIC EXTENDER
+N2K-C2232TM-E-10GE,N2K-C2232TM-E-10GE,CISCO NEXUS 2232TM-E 10GE FABRIC
+N2K-C2248-FAN,,"Cisco Nexus 2224TP, 2248TP, and 2248TP-E FEX Fan Module Port Side Exhaust"
+N2K-C2248-FAN-B,N2K-C2248-FAN-B,"Cisco Nexus 2224TP, 2248TP, and 2248TP-E FEX Fan Module, Back-to-front Airflow - fan unit"
+N2K-C2248TF-E,N2K-C2248TF-E,CISCO NEXUS 2248TP SERIES 1GE
+N2K-C2248TP-1GE,N2K-C2248TP-1GE,Cisco Nexus 2000 Series 1GE Fabric Extender
+N2K-C2248TP-BUN,N2K-C2248TP-BUN,CISCO NEXUS 2248TP GE FABRIC EXTEND
+N2K-C2248TP-E,N2K-C2248TP-E,CISCO NEXUS 2248TP-GE FABRIC EXT
+N2K-C2248TP-E-1GE,N2K-C2248TP-E-1GE,NEXUS 2248TP-E GE FABRIC EXTENDER
+N2K-C2248TPE-FA-B,N2K-C2248TPE-FA-B,"N2K-C2248TP-E-1GE, 2 AC PS"
+N2K-C2348TQ-10G-E,N2K-C2348TQ-10G-E,48 x 100MBASE-T and 1/10GBASE-T port host interfaces (RJ-45) and up to 6 QSFP+ 10/40 Gigabit Ethernet fabric interfaces
+N2K-C2348TQ-10GE,N2K-C2348TQ-10GE,CISCO NEXUS 2348TQ 10GE FABRIC EXT
+N2K-C2348TQ4F,N2K-C2348TQ4F,10GE Fabric Extender - Expansion module - Gigabit Ethernet / 10Gb Ethernet x 48 + 40 Gigabit QSFP+ x 6 - with 4 x QSFP-Bidi or 2x 40GE Fabric Extender Transceiver and 8x 10GE Fabric Extender Transceiver
+N3K-C3048-FAN,N3K-C3048-FAN,"Cisco Nexus 3048 Fan Module, Standard Airflow - fan unit"
+N3K-C3048-FAN-B,N3K-C3048-FAN-B,"CISCO NEXUS 3048 FAN MODULE, REVERSED AIRFLOW - FAN UNIT"
+N3K-C3048TP-1GE,N3K-C3048TP-1GE,CISCO NEXUS 3048TP 1GE SWITCH 48
+N3K-C3064-ACC-KIT,N3K-C3064-ACC-KIT,"NEXUS 3000 ACCESSORY KIT, N3K-C306T"
+N3K-C3064-FAN-B,N3K-C3064-FAN-B,"Nexus 3064 Fan Module, Port side intake Airflow, Spare"
+N3K-C3064PQ-10GX,,Switch - L3 - managed - 48 x SFP+ + 4 x QSFP+ (breakout compatible) - front to back airflow - rack-mountable
+N3K-C3064TQ-10GT,N3K-C3064TQ-10GT,"NEXUS 3064-T, 48 10GBASE-T AND"
+N3K-C3172PQ-XL,N3K-C3172PQ-XL,CISCO NEXUS 3172PQ-XL - SWITCH - 72
+N3K-C3172TQ-10GT,N3K-C3172TQ-10GT,NEXUS 3172T 48 X 1/10GBASE-T
+N3K-C3548P-10G,N3K-C3548P-10G,"N3K-C3064-ACC-KIT, N3548-BAS1K9"
+N3K-C3548P-10GX,N3K-C3548P-10GX,Cisco Nexus 3548-X Layer 3 Switch - Manageable - 10 Gigabit Ethernet - 10GBase-X - Refurbished - 3 Layer Supported - Optical Fiber - 1U High - Rack-mountable 
+N5548-ACC-KIT=,N5548-ACC-KIT=,CISCO - NETWORK DEVICE ACCESSORY KE
+N5548P-FAN(=),N5548P-FAN(=),CISCO NEXUS 5548P/5548UP FAN MODULE
+N55-D160L3-V2,N55-D160L3-V2,CISCO NEXUS 5548 LAYER 3 DAUGHTER
+N55-DL2,N55-DL2,NEXUS 5548 LAYER 2 DAUGHTER CARD
+N55-M16P,N55-M16P,"CISCO  NEXUS 5500 MODULE 16P 10GE
+Cisco Expansion Module - For Data Networking, Optical Network - 16 x Expansion Slots"
+N55-M16UP,N55-M16UP,NEXUS 5500 UNIFIED PORTS MODULE 16P
+N55-M4Q,N55-M4Q,CISCO N55-M4Q - 4 PORT EXP. MODULE
+N55-PAC-1100W,N55-PAC-1100W,"Nexus 5500 PS, 1100W, Front to Back Airflow"
+N55-PAC-1100W-B,N55-PAC-1100W-B,1100W AC POWER SUPPLY W BACK-FR
+N55-PAC-750W,N55-PAC-750W,NEXUS 5500 PS 750W
+N5696-M12Q,N5696-M12Q,CISCO NEXUS LEM - EXPANSION MODULE
+N5K-C5010P-BF,N5K-C5010P-BF,N5000 1RU CHASSIS
+N5K-C5020P-BF,N5K-C5020P-BF,CISCO NEXUS 5020 - SWITCH - 40 PORT
+N5K-C5548UP-FA,,Cisco Nexus 5548 UP Chassis 32-Port 10Gb Ethernet Switch w PSU
+N5K-C5596UP-FA,N5K-C5596UP-FA,"Nexus 5596UP 2RU Chassis, 2PS, 4 Fans, 48 Fixed 10GE Ports"
+N5K-C5624Q,N5K-C5624Q,NEXUS 5624Q VXLAN 1RU CHASSIS
+N5K-C5672UP,N5K-C5672UP,"Nexus 5672UP 1RU, 32x10G SFP+, 16pxUP SFP+, 6x40G QSFP+"
+N5K-PAC-550W,N5K-PAC-550W,NEXUS 5010 POWER SUPPLY UNIT (550W)
+N5K-PAC-750W,N5K-PAC-750W,"NEXUS 5020 PSU MODULE, 100-240VAC"
+N6K-C6001-FAN-F,N6K-C6001-FAN-F,Nexus 6000 Fan Module - FAN FOR PORT SIDE EXHAUST FRONT-BACK AIRFLOW
+N77-AC-3KW,,CISCO - POWER SUPPLY - HOT-PLUG /
+N77-C7706,,CISCO NEXUS 7706 CHASSIS
+N77-C7706-FAB-2,,CISCO NEXUS 7700 FABRIC-2 MODULE
+N77-C7706-FAN,,N77-C NEXUS 7700 SWITCHES -10-SLOT
+N77-F324FQ-25,,Cisco Nexus 7700 F3-Series 24-Port 40 Gigabit Ethernet Module
+N77-F348XP-23,,NEXUS 7700 F3-SERIES 48 PORT 10GBE
+N77-M312CQ-26L,,NEXUS 7700 M3-SERIES 12 PORT 100GE
+N77-SUP2E,,CISCO NEXUS 7700 SUPERVISOR 2E
+N7K-AC-6.0KW,N7K-AC-6.0KW,6.0KW AC POWER SUPPLY MODULE
+N7K-AC-7.5KW-US,N7K-AC-7.5KW-US,NEXUS 7000 7.5KW AC POWER SUPPLY
+N7K-C7004-FAN,N7K-C7004-FAN,Cisco Nexus 7000 Series 4-Slot Fan Tray - Fan tray - for Nexus 7004 Bundle
+N7K-C7009-FAB-2,N7K-C7009-FAB-2,9SLOT CHASSIS 110GBPS/SLOT FABRIC 0
+N7K-C7009-FAN,N7K-C7009-FAN,NEXUS 7000 9 SLOT FAN
+N7K-C7010,N7K-C7010,NEXUS N7K-C7010 10-SLOT CHASSIS
+N7K-C7010-FAB-1,N7K-C7010-FAB-1,CISCO NEXUS 7010 46GBPS FABRIC MOD
+N7K-C7010-FAB-2,N7K-C7010-FAB-2,CISCO NEXUS 7010 110GBPS FABRIC MOD
+N7K-C7010-FAN-F,N7K-C7010-FAN-F,CISCO NEXUS 7000 SERIES-10-SLOT FAN
+N7K-C7010-FAN-S,N7K-C7010-FAN-S,N7K-C7010-FAN-S V02
+N7K-C7018,N7K-C7018,CISCO NEXUS 18 SLOT CHASSIS
+N7K-C7018-FAB-1,N7K-C7018-FAB-1,NEXUS 7018 46GBPS SLOT FABRIC MOD
+N7K-C7018-FAN,N7K-C7018-FAN,CISCO NEXUS 7000 SERIES-18-SLOT FAE
+N7K-CLK-BLANK,,CISCO NEXUS 7000 NETWORK CLOCK MOD
+N7K-F248XP-25E,N7K-F248XP-25E,NEXUS 7000 F2-SERIES 48 PORT 1/10G
+N7K-F248XT-25E,N7K-F248XT-25E,NEXUS 7000 F2-SERIES 48 PORT 1/10G
+N7K-F312FQ-25,N7K-F312FQ-25,Cisco Nexus 7000 F3-Series 12-Port 40 Gigabit Ethernet Module - Expansion module - 40 Gigabit QSFP+ x 12
+N7K-F348XP-25,N7K-F348XP-25,NEXUS 7000 F3-SERIES 48 PORT 10GBE
+N7K-M108X2-12L,N7K-M108X2-12L,8-PORT 10 GIGABIT ETHERNET MODULE
+N7K-M132XP-12,N7K-M132XP-12,NEXUS 7000 - 32 PORT 10GBE
+N7K-M132XP-12L,N7K-M132XP-12L,CISCO N7K-M132XP-12L NEXUS 7000 M1C
+N7K-M148GS-11L,N7K-M148GS-11L,NEXUS 7000 - 48 PORT GE MODULE XL
+N7K-M148GT-11,N7K-M148GT-11,CISCO NEXUS 7000 SERIES 48-PORT
+N7K-M148GT-11L,N7K-M148GT-11L,GIGABIT ETHERNET MODULE WITH XL OP
+N7K-M206FQ-23L,N7K-M206FQ-23L,Cisco Nexus 7000 M2-Series 6 Port 40 GbE with XL Option
+N7K-M224XP-23L,N7K-M224XP-23L,Cisco Nexus 7000 M2-Series 24 Port 10 GbE with XL Option - switch - 24 ports - plug-in module
+N7K-MODULE-BLANK,,CISCO I/O MODULE BLANK SLOT COVER
+N7K-SUP1,N7K-SUP1,NEXUS 7000 SUPERVISOR MODULE
+N7K-SUP2E,N7K-SUP2E,NEXUS 7000 - SUPERVISOR 2 ENHANCED
+N93-LAN1K9,N93-LAN1K9,Cisco NX-OS Enhanced Layer 3 - license - 1 license
+N9K-C92160YC-X,,NEXUS 9K FIXED WITH 48P 10G SFP+
+N9K-C92348GC-X,,Cisco Nexus 92348GC-X - switch - 48 ports - managed - rack-mountable
+N9K-C9300-RMK,,RACK MOUNTING KIT - FOR NEXUS 9312T
+N9K-C93108TC-EX,,Cisco Nexus 93108TC-EX Switch - L3 - 48 x 10GBase-T + 6 x 40
+N9K-C93108TC-FX,N9K-C93108TC-FX,"Cisco Nexus 9300 with 48p 10G BASE-T and 6P 40G/100G QSFP28, MACsec capable"
+N9K-C93108TC-FX3P,N9K-C93108TC-FX3P,Cisco Nexus 93108TC-FX3P - Switch - managed - 48 x 10GBase-T + 6 x 40 Gigabit / 100 Gigabit QSFP28 - rack-mountable
+N9K-C93120TX,N9K-C93120TX,Nexus 9300 with 96p 1/10G-T and 6p 40G QSFP
+N9K-C93180LC-EX,,N9K-C93180LC-EX - CISCO NEXUS
+N9K-C93180YC-EX,,Cisco Nexus 93180YC-EX - Switch - L3 - 48 x 1/10/25 Gigabit SFP+ + 6 x 40/100 Gigabit QSFP+ - rack-mountable
+N9K-C93180YC-FX,N9K-C93180YC-FX,"Cisco Nexus 93180YC-FX Layer 3 Switch - Manageable - 10 Gigabit Ethernet, 40 Gigabit Ethernet - 10GBase-X, 40GBase-X - 3 Layer Supported - Modular - 260 W Power Consumption - Optical Fiber - 1U High - Rack-mountable"
+N9K-C93180YC-FX3,,Cisco Nexus 93180YC-FX3 - Switch - L3 - managed - 48 x 1/10/25 Gigabit SFP+ + 6 x 40/100 Gigabit QSFP28 - rack-mountable
+N9K-C93240YC-FX2,N9K-C93240YC-FX2,Cisco Nexus 93240YC-FX2 - Switch - L3 - managed - 48 x 1/10/25 Gigabit SFP + 12 x 40/100 Gigabit QSFP28 - rack-mountable
+N9K-C9332C,N9K-C9332C,Cisco Nexus 9332C ACI Spine - Switch - 32 x 100 Gigabit QSFP28 / 40 Gigabit QSFP28 + 2 x 1 Gigabit / 10 Gigabit SFP+ - rack-mountable
+N9K-C9332PQ,N9K-C9332PQ,"Nexus 9300 Series, 32p 40G QSFP+"
+N9K-C9336C-FX2,,"Cisco Nexus 9300 Series Switch, 36P 40/100G QSFP28"
+N9K-C9348GC-FXP,N9K-C9348GC-FXP,"Cisco Nexus 9348GC-FXP Ethernet Switch - 48 Ports - Manageable - Gigabit Ethernet, 25 Gigabit Ethernet, 100 Gigabit Ethernet - 10/100/1000Base-T, 25GBase-T, 100GBase-X"
+N9K-C93600CD-GX,N9K-C93600CD-GX,"Wired Switch N9K-C93600CD-GX,1RU, IPv6, TCP/IP,Layer 2,Layer 3,Power supply,28 x 100/40-Gbps QSFP28 ports and 8 x 400/100-Gbps QSFP-DD ports, 1 RJ-45 and 1 SFP,USB RS-232,CPU 4 cores,32 GB RAM,128 GB SSD"
+N9K-C9364C,,CISCO NEXUS 9364C ACI SPINE SWITCH
+N9K-C9372PX,,CISCO NEXUS 9372PX - SWITCH - L3
+N9K-C9372PX-E,N9K-C9372PX-E,"Cisco Nexus 9372PX-E Layer 3 Switch - Manageable - 40 Gigabit Ethernet, 10 Gigabit Ethernet - 40GBase-X, 10GBase-X - 4 Layer Supported - Modular - Optical Fiber - 1U High - Rack-mountable"
+N9K-C9372TX,,CISCO NEXUS 9372TX - SWITCH
+N9K-C9396PX,,"Cisco Nexus 9396PX - Switch - L3 - managed - 48 x 1 Gigabit / 10 Gigabit SFP+ + 6 or 12 x 40 Gigabit QSFP+ - desktop, rack-mountable"
+N9K-C9500-P-CV,,NEXUS 9500 POWER SUPPLY SLOT COVER
+N9K-C9500-RMK,,CISCO NEXUS 9500 RACK MOUNT KIT FS
+N9K-C9504,,Cisco Nexus 9504 - Switch - front to back airflow - rack-mountable
+N9K-C9504-FM,,CISCO NEXUS 9500 PLATFORM FABRIC
+N9K-C9504-RMK=,,CISCO RACK MOUNTING KIT - FOR NEXUS
+N9K-C9508,,CISCO NEXUS 9508 CHASSIS BUNDLE -
+N9K-C9508-FAN,,CISCO FAN TRAY FOR NEXUS 9508 CHASS
+N9K-C9508-FM,,FABRIC MODULE FOR NEXUS 9504 CHASSS
+N9K-C9508-FM-E,,CISCO NEXUS 9500 PLATFORM FABRIC
+N9K-M12PQ,,"ACI capable Uplink Module for Nexus 9300, 12p 40G QSFP"
+N9K-M6PQ,N9K-M6PQ,"ACI capable Uplink Module for Nexus 9300, 6p 40G QSFP"
+N9K-PAC-3000W-B,,Cisco - Power supply - hot-plug / redundant (plug-in module) - AC 200-240 V - 3000 Watt
+N9K-PAC-650W,N9K-PAC-650W,"Cisco Nexus 9300 650W AC PS, Hot Air Out (Red)"
+N9K-PAC-650W-B,N9K-PAC-650W-B,CISCO NEXUS 9000 POWER SUPPLY
+N9K-SUP-B,,CISCO NEXUS 9500 SUPERVISOR B
+N9K-SUP-B+,,Cisco Nexus 9500 Supervisor B+ - Control processor - plug-in module
+N9K-X9432PQ,,CISCO NEXUS X9432PQ - EXPANSION MOD
+N9K-X9464PX,,CISCO NEXUS X9464PX - EXPANSION MOD
+N9K-X9464TX,,NEXUS 9500 LINECARD 48P 1/10G-T 4P
+N9K-X9564PX,,"Nexus 9500 linecard, VxLAN Routing, 48p 1/10G SFP+ & 4p QSFP"
+N9K-X9564TX,,CISCO NEXUS X9564TX - EXPANSION
+N9K-X9636PQ,,9500 36 PORT 40G QSFP LINECARD
+N9K-X97160YC-EX,,Cisco Nexus X97160YC-EX - Expansion module - 25 Gigabit SFP28 x 48 + 100 Gigabit QSFP28 x 4
+N9K-X9736C-EX,,CISCO N9K-X9736C-EX 36-PORT 100-GIG
+N9K-X9788TC-FX,,Cisco Nexus X9788TC-FX - Expansion module - Gigabit Ethernet / 10Gb Ethernet x 48 + 100 Gigabit QSFP28 x 4
+NCS-5501,NCS-5501,CISCO NETWORK CONVERGENCE SYSTEM
+NIM-16A,,Cisco 16 Channel Async serieal interface for ISR4000 series router
+NIM-1CE1T1-PRI,NIM-1CE1T1-PRI,CISCO MULTIFLEX TRUNK VOICE AND WAN
+NIM-1GE-CU-SFP,,1 PORT DUAL MODE GE/SFP MODULE
+NIM-1MFT-T1/E1,NIM-1MFT-T1/E1,Cisco 1 port Multi-flex Trunk Voice/Clear-channel Data T1/E1 Module
+NIM-2FXO,NIM-2FXO,Cisco 2-port Network Interface Module - FXO
+NIM-2FXS,NIM-2FXS,2-PORT FXS NIM MODULE
+NIM-2FXS/4FXO,NIM-2FXS/4FXO,CISCO 2PT FXS/FXS-E/DID
+NIM-2FXS/4FXOP,NIM-2FXS/4FXOP,Expansion module - FXS/DID x 2 + FXO x 4
+NIM-2FXSP,NIM-2FXSP,"Cisco 2-Port Network Interface Module - FXS, FXS-E and DID - For Voice - 2 x FXS/DID Network"
+NIM-2GE-CU-SFP,,Cisco WAN Network Interface Module - Expansion module - combo Gigabit SFP x 2
+NIM-2MFT-T1/E1,,Cisco Fourth-Generation Multi-flex Trunk Voice/Clear-channel Data T1/E1 Module - expansion module - T1/E1 x 2
+NIM-2T,NIM-2T,2-Port Serial WAN Interface card
+NIM-4E/M,NIM-4E/M,"Cisco 4-Port E/M Network Interface Module - For Voice, Data Networking - 4 x E&M"
+NIM-4FXO,NIM-4FXO,Cisco Fourth-Generation Network Interface Module - Voice / fax module - analog ports: 4
+NIM-4FXS,NIM-4FXS,NETWORK INTERFACE MODULE 4FXS
+NIM-4FXSP,NIM-4FXSP,Cisco Network Interface Module - Expansion module - FXS/DID x 4
+NIM-4G-LTE-VZ,NIM-4G-LTE-VZ,CISCO FOURTH-GENERATION NETWORK
+NIM-4MFT-T1/E1,NIM-4MFT-T1/E1,CISCO FOURTH-GENERATION MULTI-FLEX
+NIM-ES2-4,,4-PORT LAYER 2 GIGABIT LAN NIM
+NIM-ES2-8,,Cisco Network Interface Module - Expansion module - Gigabit Ethernet x 8
+NIM-ES2-8-P,,Cisco 8PORT POE/POE+ LAYER 2 GE SWITCH NETWORK INTERFACE MODULE
+NIM-LTEA-EA,NIM-LTEA-EA,Cisco Fourth-Generation Network Interface Module - Wireless cellular modem - 4G LTE Advanced
+NIM-PVDM-256,NIM-PVDM-256,"Cisco 256-Channel Density Voice DSP Module - For Data NetworkingNetwork Interface Module (NIM)
+"
+NIM-SSD,NIM-SSD,CISCO NIM CARRIER CARD - STORAGE
+NM-1A-T3/E3,NM-1A-T3/E3,1-Port T3/E3 ATM network Module
+NM-1HSSI,NM-1HSSI,1 PORT HIGH SPEED SERIAL
+NM-1T3/E3,NM-1T3/E3,One port T3/E3 network module
+NM-1V,NM-1V,CISCO ONE PORT VOICE/FAX INTERFACE
+NM-2W,NM-2W,2 WAN Card Slot Network Module(no
+NM-32A,NM-32A,32 port Asynchronous Module
+NM-4T,NM-4T,4-Port Serial Network Module
+NM-BLANK-PANEL=,,Blank Network Module Panel
+NM-BLANK-T1,NM-BLANK-T1,Cisco Catalyst Type 1 Network Module Blank
+NM-ESW-16,NM-ESW-16,16-PORT 10/100 ETHERNET MODULE
+NM-HD-2V,NM-HD-2V,Cisco 2-Slot Cisco IP Communications Voice/Fax Network Module - 2.0 x Expansion Slots
+NM-HD-2VE,NM-HD-2VE,Two-slot IP Communications Enhanced
+NM-HDA-4FXS,NM-HDA-4FXS,HIGH DENSITY ANALOG VOICE/FAX
+NM-HDV2-2T1/E1,NM-HDV2-2T1/E1,IP Communications High-Density
+NPE-400,NPE-400,7200VXR NPE-400
+NPE-G1,NPE-G1,7200 Network Processing Engine with
+NPE-G2,NPE-G2,7200 series NPE-G2 engine with 3
+NXA-AIRFLOW-SLV3,NXA-AIRFLOW-SLV3,Cisco Airflow Extension Sleeve-extend 0.8RU for N9K-C93240YC-FX2
+NXA-FAN-160CFM-PE,,"Cisco Nexus Single Fan, Port-side exhaust airflow"
+NXA-FAN-160CFM-PI,NXA-FAN-160CFM-PI,"Cisco Network device fan module Port-side intake
+"
+NXA-FAN-30CFM-B,,"Cisco Nexus Reversed Airflow Fan for Nexus 2K, 3K and 9K"
+NXA-FAN-30CFM-F,,"Cisco Nexus Single Fan, Port-side exhaust airflow"
+NXA-FAN30CFM-F,NXA-FAN30CFM-F,"Nexus 2K/3K/9K Single Fan, port side exhaust airflow"
+NXA-FAN-35CFM-PE,NXA-FAN-35CFM-PE,NEXUS 2K/3K/9K SINGLE FAN PORT SIDE INTAKE AIRFLOW
+NXA-FAN-35CFM-PI,NXA-FAN-35CFM-PI,Cisco - Fan unit
+NXA-FAN-65CFM-PE,,Nexus Fan 65CFM with port side exhaust airflow
+NXA-FAN-65CFM-PI,NXA-FAN-65CFM-PI,Cisco - Network device fan module - burgundy Port Side Intake
+NXA-PAC-1100W,,"NEXUS 1100W PLATINUM PS, FORWARD"
+NXA-PAC-1100W-B,,CISCO NEXUS 5500/6000 PLATINUM PSU
+NXA-PAC-1100W-PE,NXA-PAC-1100W-PE,Nexus PoE AC 1100W PSU - Port Side Exhaust
+NXA-PAC-1100W-PE2,,Nexus AC 1100W PSU - Port Side Exhaust
+NXA-PAC-1100W-PI,NXA-PAC-1100W-PI,Nexus PoE AC 1100W PSU - Port Side Intake
+NXA-PAC-1200W-PE,,Cisco Nexus AC 1200W Port-side Exhaust PSU
+NXA-PAC-1200W-PI,,CISCO - POWER SUPPLY - HOT-PLUG / T
+NXA-PAC-350W-PE,NXA-PAC-350W-PE,"Cisco Nexus 9000 350W AC PS, Port-side Exhaust - 120 V AC, 230 V AC Input"
+NXA-PAC-500W,,CISCO NEXUS SW 500W AC PSU
+NXA-PAC-500W-B,NXA-PAC-500W-B,"Cisco Nexus 3064-T 500W AC PSU, Reverse Airflow (Port Side Intake)"
+NXA-PAC-500W-PE,,NEXUS AC 500W
+NXA-PAC-500W-PI,NXA-PAC-500W-PI,Cisco - power supply - hot-plug / redundant - 500 Watt - port side intake
+NXA-PAC-650W-PE,,Cisco Nexus AC 650W Port Exhaust PSU
+NXA-PAC-650W-PI,,"Cisco Nexus 9000 650W AC PS, Port-side Intake"
+NXK-ACC-KIT-1RU,,Cisco - Network device accessory kit - 1U
+NXK-MEM-16GB,,Cisco Memory Module - 16GB for Nexus switches
+ONS-SC+-10G-C,ONS-SC+-10G-C,"SFP+ -10G MR, Full C Band Tuneable DWDM SFP+, 50 Ghz, LC"
+ONS-SC+-10G-LR,ONS-SC+-10G-LR,SFP+ LR - Commercial Temp
+ONS-SC+-10G-SR,ONS-SC+-10G-SR,Cisco - SFP+ transceiver module - 10 GigE - 10GBase-SR - LC single-mode - up to 984 ft
+PA100-NA,,CISCO POWER ADAPTER FOR IP PHONES
+PA-2FE-TX,PA-2FE-TX,2-Port Fast Ethernet 100Base TX
+PA-2T3+,PA-2T3+,2 Port T3 Serial Port Adapter
+PA-4R-DTR,PA-4R-DTR,7200 SERIES 4-PORT TR
+PA-8T-V35,PA-8T-V35,"8-Port Serial, V.35 Port Adapter"
+PA-FE-TX,PA-FE-TX,FAST ETHERNET PORT ADAPTER
+PA-GE,PA-GE,Gigabit Ethernet Port Adapter
+PA-MC-2T1,PA-MC-2T1,2 port multichannel T1 port adapter
+PA-MC-2T3+,PA-MC-2T3+,MULTI-CHANNEL T3 PORT ADAPTER
+PA-MC-8TE1+,PA-MC-8TE1+,8 port multichannel T1/E1 8PRI port
+PA-MC-T3-EC,PA-MC-T3-EC,1 Port Multichannel T3 Enhanced
+PA-POS-1OC3,PA-POS-1OC3,1 Port Packet/SONET OC3c/STM1 Port
+PA-POS-2OC3,PA-POS-2OC3,2 Port Packet/SONET OC3c/STM1 Port
+PA-POS-OC3SMI,PA-POS-OC3SMI,1-PORT PACKET/SONET OC3C/STM1
+PA-T3,PA-T3,1 PORT T3 SERIAL PORT ADAPTER
+PA-T3+,PA-T3+,1 Port T3 Serial Port Adapter
+PIX-501-BUN-K9,PIX-501-BUN-K9,CISCO PIX 501 SECURITY APPLIANCE
+PIX-515,PIX-515,CISCO PIX-515
+PIX-525,PIX-525,CISCO PIX 525 SECURITY APPLIANCE
+P-LTEA-EA,,CAT6 LTE ADVANCED PLUGGABLE FOR EU
+P-LTE-EA,P-LTE-EA,Cisco - Wireless cellular modem - 4G LTE Advanced
+P-LTE-MNA,P-LTE-MNA,"Multicarrier band 14CAT4LTE Pluggable for NrthAmrc
+"
+PSU2KW-ACPI,,Cisco PSU2KW-ACPI 2000 Watt AC Port-side Air Intake
+PVDM2-32,,32-Channel Packet Voice/Fax DSP
+PVDM2-48,,48-Channel Packet Voice/Fax DSP
+PVDM2-64,PVDM2-64,Cisco 64-Channel High-Density Packet Voice/Fax DSP Module - Voice DSP module
+PVDM2-8,,8-Channel Packet Voice/Fax DSP
+PVDM3-128,,128-channel high-density voice and
+PVDM3-16,,16-channel high-density voice and
+PVDM3-192,,192-channel high-density voice and
+PVDM3-256,,256-channel high-density voice and
+PVDM3-32,,32-channel high-density voice and
+PVDM3-64,,64-channel high-density voice and
+PVDM4-128,,CISCO FOURTH-GENERATION 128-CHANNEL
+PVDM4-256,,Cisco Fourth-Generation 256-Channel High-Density Packet Voice Digital Signal Processor Module - Voice DSP module
+PVDM4-32,,Cisco 32-channel DSP module
+PVDM4-32U256,,CISCO FOURTH-GENERATION 256-CHANNEL
+PVDM4-64,,Voice DSP module - for Cisco 4451-X
+PWR-125W-AC,PWR-125W-AC,Cisco - power supply - 125 Watt
+PWR-150W-AC,PWR-150W-AC,"150W AC Power Adapter
+Cisco SCA 11000 Series Secure Content Accelerator"
+PWR-1941-POE,PWR-1941-POE,Cisco 1941 AC Power Supply with Power Over Ethernet
+PWR2-20W-AC,PWR2-20W-AC,Cisco AC Power Adapter for the Cisco 810 Series ISR - For Router
+PWR-2700-AC,PWR-2700-AC,2700W AC Power Supply for Cisco 7604/6504-E
+PWR-2700-AC/4,,2700W AC Power Supply for Cisco
+PWR-2821-51-AC,,PWR-2821-51-AC Cisco AC Power Supply for 2851 Router
+PWR-2921-51-AC,PWR-2921-51-AC,Cisco 2921/2951 AC Power Supply
+PWR-30W-AC,PWR-30W-AC,CISCO POWER ADAPTER
+PWR-3900-AC,PWR-3900-AC,Cisco 3925/3945 AC Power Supply
+PWR-3900-DC,PWR-3900-DC,Cisco 3925/3945 DC Power Supply
+PWR-4220-AC,PWR-4220-AC,Cisco Power Adapter for ISR 4221
+PWR-4320-AC,,Cisco AC Power Supply for Cisco ISR 4320
+PWR-4330-AC,,CISCO - POWER SUPPLY - AC 100/240
+PWR-4330-POE-AC,,CISCO - POWER SUPPLY (INTERNAL)
+PWR-4430-AC,,Cisco - Power supply - hot-plug / redundant (plug-in module)
+PWR-4450-1000W-AC,,1000W AC POWER SUPPLY FOR
+PWR-4450-AC,,Cisco - Power supply (internal) - AC 100/240 V - 450 Watt
+PWR-4460-650-AC,PWR-4460-650-AC,Cisco - Power supply - hot-plug / redundant (plug-in module) - AC - 650 Watt - for Integrated Services Router 4461
+PWR-66W-AC-V2,PWR-66W-AC-V2,"Cisco Version 2 - Power supply - AC 100-240 V - 66 Watt - for Cisco 896VAG 4G, 897VAG 4G, 897VAGW 4G, 897VAMG 4G, 898EAG 4G, 899G 4G, 89X"
+PWR675-AC-RPS-N1,,CISCO RPS 675 REDUDANT POWER
+PWR-7200-AC=,,Cisco 7200 AC Power Supply With
+PWR-7201-AC,,Cisco 7201 AC Power Supply option
+PWR-7513-AC,,CISCO 7513 1200W AC POWER SUPPLY
+PWR-7845-H2=,,Cisco PWR-7845-H2 AC Power Module for MCS-7845-H2 Server
+PWR-ADPT,,Cisco - Power adapter - AC 100-240 V
+PWR-C1-1100WAC=,,Cisco 1100WAC power supply
+PWR-C1-1100WAC-P,,Cisco - Power supply - hot-plug (plug-in module) - 80 PLUS Platinum - AC 115-240 V - 1100 Watt
+PWR-C1-1900WAC-P,PWR-C1-1900WAC-P,Cisco 1900W AC 80+ platinum Config 1 Power Supply
+PWR-C1-350WAC,,Cisco 350WAC power supply
+PWR-C1-350WAC-P,,Cisco Config 1 - Power supply - hot-plug / redundant (plug-in module) - 80 PLUS Platinum - AC 100-240 V - 350 Watt
+PWR-C1-440WDC,,POWER SUPPLY - HOT-PLUG / REDUNDANT
+PWR-C1-715WAC,,Cisco 715WAC power supply
+PWR-C1-715WAC-P,,Cisco Config 1 - Power supply - hot-plug / redundant (plug-in module) - 80 PLUS Platinum - AC 100-240 V - 715 Watt
+PWR-C1-715WDC,,Cisco - Power supply - hot-plug / redundant (plug-in module) - 715 Watt
+PWR-C1-BLANK,PWR-C1-BLANK,3850 / 9300 C1 Power Supply Blank
+PWR-C2-1025WAC,,Cisco - Power supply (plug-in module) - AC 100-240 V - 1025 Watt
+PWR-C2-250WAC,,Cisco Catalyst 250W AC Power Supply
+PWR-C2-640WAC,,Cisco 640W AC Config 2 Power Supply
+PWR-C2-640WDC,,CISCO 640W DC CONFIG 2 POWER SUPPLY
+PWR-C2-BLANK,,CISCO 3650 SERIES PWR-C2-BLANK POWK
+PWR-C2- BLANK,,CISCO 3650 SERIES POWER SUPPLY SLOT
+PWR-C3-750WAC-R,,Cisco 750W AC Config 3 Front-to-back Cooling Power Supply
+PWR-C45-1000AC,,Catalyst 4500 1000W AC Power Supply
+PWR-C45-1300ACV,,Catalyst 4500 1300W AC Power Supply (Data and PoE)
+PWR-C45-2800ACV,,Catalyst 4500 2800W AC Power Supply
+PWR-C45-4200ACV,,Catalyst 4500 4200W AC dual input
+PWR-C45-6000ACV,,Catalyst 4500 6000W AC dual input
+PWR-C45-9000ACV,,CISCO 9000 W AC-INPUT POWER SUPPLY
+PWR-C49-300AC,,Catalyst 4948 300-Watt AC Power
+PWR-C4-950WAC-R,,Cisco Config 4 - Power supply - hot-plug / redundant (plug-in module) - AC 115-230 V - 950 Watt
+PWR-C49E-300AC-R=,,Catalyst 4948E 300WAC power supply
+PWR-C49M-1000AC,,"4900M AC power supply, 1000 watts"
+PWR-C5-125WAC,,Cisco Config 5 Secondary Power Supply - Power supply - hot-plug (plug-in module) - AC 100-240 V - 125 Watt
+PWR-C5-1KWAC,,Cisco Config 5 - Power supply - hot-plug (plug-in module) - AC 100-240 V - 1000 Watt
+PWR-C5-1KWAC/2,PWR-C5-1KWAC/2,Cisco Config 5 Secondary Power Supply - power supply - hot-plug / redundant - 1000 Watt
+PWR-C5-600WAC,,Cisco Config 2 Secondary Power Supply - Power supply - hot-plug (plug-in module) - 600 Watt
+PWR-C5-BLANK,PWR-C5-BLANK,Cisco Systems Config 5 Power Supply Blank
+PWR-C6-125WAC,,Cisco Config 6 - Power supply - hot-plug / redundant (plug-in module) - AC - 125 Watt
+PWR-C6-1KWAC,,Cisco Config 6 - Power supply - hot-plug / redundant (plug-in module) - AC 100-240 V - 1000 Watt
+PWR-C6-600WAC,,Cisco Config 5 - Power supply - hot-plug (plug-in module) - 600 Watt
+PWR-CC1-150WAC,PWR-CC1-150WAC,Cisco C8200 1RU AC 150W PoE Power supply
+PWR-CC1-250WAC,,Cisco C8300 1RU 250W AC Power supply.
+PWR-CH1-950WDCR,,POWER SUPPLY - HOT-PLUG / REDUNDANT

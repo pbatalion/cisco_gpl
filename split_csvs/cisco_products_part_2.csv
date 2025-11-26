@@ -1,0 +1,490 @@
+Name,Internal Reference,Sales Description
+C9300X-48HX-E,,"Catalyst 9300 48-port mGig UPoE+, Network Essentials,1U - Wired - Gigabit Ethernet - 16GB RAM - 16GB Flash Memory"
+C9300X-NM-2C,C9300X-NM-2C,Cisco Catalyst 9300 2 x 40G/100G Network Module QSFP+/QSFP28
+C9300X-NM-4C,C9300X-NM-4C,Cisco Catalyst 9300 4 x 40G/100G Network Module QSFP+/QSFP28
+C9300X-NM-8M,,Cisco Catalyst 9300 Series Network Module - Expansion module - 100M/1G/2.5G/5G/10 Gigabit Ethernet x 8
+C9300X-NM-8Y,,Cisco Catalyst 9300 Series Network Module - Expansion module - 1Gb Ethernet/10Gb Ethernet/25Gb Ethernet SFP x 8
+C9400-LC-24XS,,Cisco Catalyst 9400 Series Line Card - Switch - 24 x 1 Gigabit / 10 Gigabit Ethernet - plug-in module
+C9400-LC-48HX,C9400-LC-48HX,Cisco Catalyst 9400 Series 48-Port UPOE+ 10G mGig
+C9400-LC-48S,,Cisco Catalyst 9400 Series 48-Port Gigabit Ethernet (SFP)
+C9400-LC-48T,C9400-LC-48T,"Cisco Catalyst 9400 Series Line Card - Switch - 48 x 10/100/1000 - plug-in module (60 W) - for P/N: C9404R=, C9404R-10A, C9407R-10A, C9407R-P, C9410R-96U-BNDL-1E, C9410R-96UBNDLA-RF"
+C9400-LC-48U,,Cisco Catalyst 9400 Series Line Card - Switch - 48 x 10/100/1000 - plug-in module - UPOE (60 W)
+C9400-LC-48UX,C9400-LC-48UX,"Cisco Catalyst 9400 Series 48-Port UPOE w/ 24p mGig 24p RJ-45 - For Data Networking - 24 x RJ-45 10GBase-T UPoE LAN, 24 x RJ-45"
+C9400-LC-48XS,C9400-LC-48XS,Cisco Catalyst 9400 Series Line Card - Switch - 48 x 1/10GBase-X SFP+ - plug-in module
+C9400-PWR-2100AC,C9400-PWR-2100AC,Cisco - Power supply - AC - 2100 Watt - for Catalyst 9400 Series chassis
+C9400-PWR-3200AC,,Cisco - Power supply - hot-plug / redundant (plug-in module) - AC 100-240 V - 3200 Watt 
+C9400-S-BLANK,C9400-S-BLANK,Cisco Catalyst 9400 Series Slot Blank Cover
+C9400-SSD-240GB,,CISCO - SOLID STATE DRIVE - 240 GB
+C9400-SUP-1,,"Cisco Supervisor-1 Module - Control processor - 10 GigE, 40 Gigabit LAN - plug-in module"
+C9400-SUP-1XL,,Cisco Catalyst 9400 Series Supervisor 1XL Module
+C9400-SUP-1XL-Y,,"Cisco Supervisor-1XL Module - Control processor - 10 GigE, 40 Gigabit LAN - plug-in module - with 25G Module"
+C9400X-SUP-2,C9400X-SUP-2,"Cisco Catalyst 9400 Series Supervisor Module - Control processor - 40 Gigabit LAN, 100 Gigabit Ethernet - plug-in module "
+C9404R,C9404R,Cisco Catalyst 9400 Series 4 slot chassis
+C9407-FAN,,CISCO CATALYST 9400 SERIES
+C9407R,,Cisco Catalyst 9400 Series chassis - Switch - rack-mountable
+C9410R,,Cisco Catalyst 9400 Series 10 Slot Chassis - Switch - C9410R - 13RU
+C9410-SHELF-KIT,C9410-SHELF-KIT,CISCO CATALYST 9400 SERIES 10 SLOT CHASSIS SHELF INSTALL KIT
+C9500-16X-A,,Cisco Catalyst 9500 - Network Advantage - switch - L3 - managed - 16 x 10 Gigabit Ethernet + 2 x 10 Gigabit SFP+ - rack-mountable
+C9500-24X-A,,Cisco Catalyst 9500 - Network Advantage - switch - L3 - managed - 16 x 10 Gigabit Ethernet + 8 x 10 Gigabit SFP+ - rack-mountable - with Cisco Catalyst 9500 8 x 10GE Network Module (C9500-NM-8X)
+C9500-24Y4C-A,,Cisco Catalyst 9500 - Network Advantage - switch - L3 - managed - 24 x 25 Gigabit SFP28 - rack-mountable
+C9500-32C-A,,Cisco Catalyst 9500 - Network Advantage - switch - L3 - managed - 32 x 100 Gigabit QSFP28 - rack-mountable
+C9500-32QC-A,C9500-32QC-A,Cisco Catalyst 9500 - Network Advantage - switch - L3 - managed - 32 x 40 Gigabit QSFP - rack-mountable
+C9500-40X-A,,Cisco Catalyst 9500 - Network Advantage - switch - L3 - managed - 40 x 10 Gigabit SFP+ - rack-mountable - UPOE
+C9500-48Y4C-A,,Cisco Catalyst 9500 - Network Advantage - switch - L3 - managed - 48 x 25 Gigabit SFP28 - rack-mountable
+C9500-48Y4C-E,,Cisco Catalyst 9500 - Network Essentials - switch - L3 - managed - 48 x 25 Gigabit SFP28 - rack-mountable
+C9500-4PT-KIT,C9500-4PT-KIT,Extension rails and brackets for four-point mounting for Cisco Catalyst 9500 Series
+C9500-ACC-KIT-19I=,,"Accessory Kit for Cisco Catalyst 9500 Series - 19"" rack mount"
+C9500-ACCKITH-19I=,,Accessory Kit for Cisco Catalyst 9500 Series – High-End – 19″ rack mount
+C9500ACCKITH19I,,CISCO | 9500 ACCESSORY KIT
+C9500-NM-2Q,,Cisco Catalyst 9500 2 x 40GE Network Module
+C9500-NM-8X,,Cisco Catalyst 9500 Series Network Module - Expansion module - 10 Gigabit SFP+ x 8
+C9500-NM-BLANK,,CATALYST 9500 NETWORK MODULE BLANK
+C9600-PWR-2KWAC,C9600-PWR-2KWAC,Power supply - hot-plug / redundant (plug-in module) - AC 90-140/180-264 V - 2000 Watt
+C9800-40-K9,,Cisco Catalyst 9800 Wireless Controller - Network management device - 10 GigE - Wi-Fi 5 - 1U - rack-mountable
+C9800-80-K9,,CISCO CATALYST 9800 WIRELESS
+C9800-AC-750W-R,C9800-AC-750W-R,"Cisco - Power supply - hot-plug (plug-in module) - 750 Watt - for Catalyst 9800 Wireless Controller, 9800-80 Wireless Controller"
+C9800-L-C-K9,,Cisco Catalyst 9800-L Wireless Controller - network management device - Wi-Fi 6
+C9800-L-F-K9,C9800-L-F-K9,Cisco Catalyst 9800-L Wireless Controller - Network management device - 10 GigE - Wi-Fi 6 - 1U - rack-mountable
+C9800L-RMNT,C9800L-RMNT,C9800 Wireless Controller Rack Mount Tray
+C9K-F1-SSD-BLANK,C9K-F1-SSD-BLANK,Cisco 9500 SSD Blank
+C9K-PWR-1600WAC-R,,Cisco Catalyst 9500 1600WAC Power Supply
+C9K-PWR-650WAC-R,,Cisco - Power supply - hot-plug / redundant (plug-in module) - AC 90-264 V - 650 Watt
+C9K-PWR-930WDC-R,,POWER SUPPLY - HOT-PLUG / REDUNDANT
+C9K-T1-FANTRAY,C9K-T1-FANTRAY,Catalyst 9500 Type 4 front to back cooling Fan
+C9K-T2-FANTRAY,C9K-T2-FANTRAY,Cisco Type 5 - Fan tray - for Catalyst 9500
+C9K-WALL-TRAY,,Wall Mount Bracket for C9200X Switches
+CAB-16AWG-AC,,"AC Power cord, 16AWG"
+CAB-AC,,"AC Power Cord - US, Cisco Compatible, 6ft, Black"
+CAB-AC2=,,AC Power cord North America
+CAB-AC-C5=,,"AC Power Cord, Type C5, US"
+CAB-AC-C6K-TWLK,CAB-AC-C6K-TWLK,"POWER CORD, 250VAC 16A, TWIST LOCK NEMA L6-20 PLUG, US"
+CAB-ASYNC-8,,SERIAL CABLE - FOR CISCO 4451X
+CAB-C13-C14-AC,CAB-C13-C14-AC,Cisco Jumper - Power cable - IEC 60320 C13 to IEC 60320 C14 - 10 ft
+CAB-C13-CBN,CAB-C13-CBN,Cisco Cabinet Jumper - power cable - IEC 60320 C13 to IEC 60320 C14 - 1 in
+CAB-C15-AC,,"AC Power Cord (North America), C15,"
+CAB-C15-CBN,,"Cabinet Jumper Power Cord, 250 VAC 13A, C14-C15 Connectors 6 FT"
+CAB-C19-CBN-08,,Cisco Cabinet Jumper Power Cable C20 to C19 - 8FT
+CAB-CONSOLE-RJ45,,Console Cable 6ft with RJ45 and DB9F
+CAB-CONSOLE-USB,,Console Cable 6 ft with USB Type A and mini-B
+CAB-CONSOLE-USB-RJ45,,RJ-45/USB Network/Data Transfer Cable - 6 ft RJ-45/USB Network/Data Transfer Cable for Console - First End: USB Type A - Male - Second End: RJ-45 Network - Male
+CAB-L520P-C19-US=,,NEMA L5-20 to IEC-C19 6ft US
+CAB-L620P-C19-US,,NEMA L6-20 to IEC-C19 14ft US
+CAB-OCTAL-ASYNC,,8 Lead Octal Cable (68 pin to 8
+CAB-RPS-1614=,,1 RPS 675 connector cable 16/14
+CAB-RPS2300-E,,RPS2300 Cable for Catalyst
+CAB-SPWR-150CM=,,Cisco StackPower - Power cable - 5 ft
+CAB-SPWR-30CM,,Cisco StackPower - Power cable - 1 ft
+CAB-STACK-1M,,Cisco StackWise 1M Stacking Cable
+CAB-STACK-3M,,Cisco StackWise 3M Stacking Cable
+CAB-STACK-50CM,,Cisco StackWise 50CM Stacking Cable
+CAB-STK-E-0.5M,,CISCO BLADESWITCH 0.5M STACK CABLE
+CAB-STK-E-1M,,Cisco FlexStack 1M Stacking Cable
+CAB-STK-E-3M,,CISCO FLEXSTACK 3M STACKING CABLE
+CAB-TA-NA,,Cisco - Power cable - IEC 60320 C15 to NEMA 5-15 (M) - AC 110 V - 8 ft - North America
+CAB-US515P-C19-US,,NEMA 5-15 to IEC-C19 13ft US
+CAB-US620P-C19-US,CAB-US620P-C19-US,Cisco Standard Power Cord - 13.20 ft Cord Length
+CAB-V35FC,,"V.35 Cable, DCE, Female, 10 Feet"
+CAB-V35MT,,"V.35 Cable, DTE, Male, 10 Feet"
+CBS250-48T-4G,CBS250-48T-4G,Cisco Business 250 Series CBS250-48T-4G - Switch - L3 - smart - 48 x 10/100/1000 + 4 x Gigabit SFP - rack-mountable
+CBS250-8PP-D,CBS250-8PP-D,CBS250 Smart 8-port GEPartialPoEDesktopExtPSU
+CBS350-16P-2G-NA,,CISCO BUSINESS 350 SERIES 350-16P
+CBS350-48P-4G-NA,CBS350-48P-4G-NA,"Cisco 350 CBS350-48P-4G Ethernet Switch - 52 Ports - Manageable - Gigabit Ethernet - 1000Base-T, 1000Base-X - 2 Layer Supported - Modular - 4 SFP Slots - 59.73 W Power Consumption - 370 W PoE Budget"
+CBS350-48P-4X-NA,CBS350-48P-4X-NA,"Cisco 350 CBS350-48P-4X Ethernet Switch - 48 Ports - Manageable - Gigabit Ethernet, 10 Gigabit Ethernet - 1000Base-T, 10GBase-X - 2 Layer Supported - Modular - 60.73 W Power Consumption - 370 W PoE Budget - Optical Fiber, Twisted Pair - PoE Ports - Rack-mountable"
+CBS350-8P-2G,,Cisco Business 350 Series 350-8P-2G - Switch - L3 - managed - 8 x 10/100/1000 (PoE+) + 2 x combo SFP - rack-mountable - PoE+ (67 W)
+CF-ADAPTER-SP,,SP adapter  for SUP720 and
+CFP-100G-LR4,,CISCO - CFP TRANSCEIVER MODULE
+CFP-40G-SR4,,CISCO - CFP TRANSCEIVER MODULE
+CGR-2010/K9,,CISCO 2010 - ROUTER - GIGE - RACK-
+CGR-SLOT-DIVIDER,,CISCO NETWORK DEVICE SLOT DIVIDERCI
+CGS-2520-16S-8PC,CGS-2520-16S-8PC,"Switch - managed - 8 x 10/100 (PoE) + 16 x SFP + 2 x combo Gigabit SFP - desktop, rack-mountable - PoE"
+CGS-2520-24TC,,CISCO 2520 CONNECTED GRID SWITCH
+CISCO1760,CISCO1760,CISCO 1760 ROUTER WITH 1 T1 WIC
+CISCO1760-VPN/K9,CISCO1760-VPN/K9,CISCO1760-VPN/K9
+CISCO1841,CISCO1841,"Modular Router w/2xFE, 2 WAN slots,"
+CISCO1841-SEC/K9,CISCO1841-SEC/K9,1841 Security
+CISCO1921/K9,CISCO1921/K9,"C1921 Modular Router, 2 GE, 2 EHWIC"
+CISCO1941/K9,CISCO1941/K9,"Cisco 1941 w/2 GE,2 EHWIC"
+CISCO1941W-A/K9,CISCO1941W-A/K9,Cisco 1941 Router w/ 802.11 a/b/g/n
+CISCO2511,CISCO2511,Router - serial
+CISCO2611XM,CISCO2611XM,CISCO 2611XM
+CISCO2621XM,CISCO2621XM,CISCO2621XM DUAL 10/100 ETHERNET
+CISCO2651XM,CISCO2651XM,CISCO2651XM
+CISCO2801,CISCO2801,2801 w/AC
+CISCO2801-V/K9,CISCO2801-V/K9,"Cisco 2801 Voice Bundle, IOS SP Services, PVDM2-8, 64 MB Flash/256 MB DRAM"
+CISCO2801-VSEC-SRST/K9,CISCO2801-VSEC-SRST/K9,"Cisco 2801 VSEC Bundle with PVDM2-8, FL-SRST-24, Adv IP Serv, 128F/256D"
+CISCO2811,CISCO2811,2811 w/ AC
+CISCO2811-DC,CISCO2811-DC,2811 w/ DC
+CISCO2821,CISCO2821,2821 w/ AC
+CISCO2821-SEC/K9,CISCO2821-SEC/K9,"2821 Security Bundle,Adv"
+CISCO2851-SEC/K9,CISCO2851-SEC/K9,"2851 Security Bundle,Adv"
+CISCO2901/K9,CISCO2901/K9,"Cisco 2901 w/2 GE,4 EHWIC,2"
+CISCO2901-V/K9,CISCO2901-V/K9,"Cisco 2901 Router w/ Voice Bundle, 2 x GE, 4 x Enhanced WIC, 2 x DSP, 1 x SM, 256MB Compact Flash Memory, 512MB DRAM Memory"
+CISCO2911/K9,CISCO2911/K9,"Cisco 2911 w/3 GE,4 EHWIC,2 DSP,1"
+CISCO2911-SEC/K9,CISCO2911-SEC/K9,Cisco 2911 Security Bundle w/SEC
+CISCO2911-V/K9,CISCO2911-V/K9,"Cisco 2911 Voice Bundle, PVDM3-16,"
+CISCO2921/K9,CISCO2921/K9,"Cisco 2921 w/3 GE,4 EHWIC,3 DSP,1"
+CISCO2921-V/K9,CISCO2921-V/K9,"Cisco 2921 Voice Bundle, PVDM3-32,"
+CISCO2951/K9,CISCO2951/K9,"Cisco 2951 w/3 GE,4 EHWIC,3 DSP,2"
+CISCO2951-V/K9,CISCO2951-V/K9,"Cisco 2951 Voice Bundle, PVDM3-32,"
+CISCO2951-VSEC/K9,CISCO2951-VSEC/K9,Cisco 2951 Voice Security Bundle - Router - voice / fax module - 1GbE - WAN ports: 3 - rack-mountable
+CISCO3660,CISCO3660,CISCO 3660 ROUTER
+CISCO3662-AC,CISCO3662-AC,CISCO 3662 ROUTER
+CISCO3725,CISCO3725,"CISCO 3725 RTR 2SLOTS, 2FE PORTS"
+CISCO3825,CISCO3825,"3825 w/AC PWR, 2GE,1SFP, 2NME,"
+CISCO3845,CISCO3845,"3845 w/AC PWR,2GE,1SFP,4NME,4HWIC,"
+CISCO3845FANASSY=,,Cisco 3845 Fan Assembly and Bezel
+CISCO3845-MB=,CISCO3845-MB=,Cisco 3845 motherboard
+CISCO3925/K9,CISCO3925/K9,Cisco 3925
+CISCO3925-SEC/K9,CISCO3925-SEC/K9,Cisco 3925 Security Bundle w/SEC
+CISCO3945/K9,CISCO3945/K9,Cisco 3945
+CISCO3945-SEC/K9,CISCO3945-SEC/K9,Cisco 3945 Security Bundle w/SEC
+CISCO3945-V/K9,CISCO3945-V/K9,"Cisco 3945 Voice Bundle, PVDM3-64,"
+CISCO7201,CISCO7201,"Cisco 7201 Chassis, 1GB Memory,"
+CISCO7204VXR,CISCO7204VXR,"Cisco 7204VXR, 4-slot chassis, 1 AC"
+CISCO7206,CISCO7206,EMPTY 7206 SERIES CHASSIS
+CISCO7206VXR,CISCO7206VXR,"Cisco 7206VXR, 6-slot chassis, 1 AC"
+CISCO7304-G100-CH,CISCO7304-G100-CH,Channel
+CISCO7507,CISCO7507,CISCO 7500 SERIES 7-SLOT ROUTER
+CISCO7513,CISCO7513,CISCO 7500 13 SLOT ROUTER
+CISCO7606,CISCO7606,CISCO 7606 ROUTER CHASSIS
+CISCO881W-GN-A-K9,CISCO881W-GN-A-K9,Cisco 881 Ethernet Sec Router
+CISCO886VA-K9,CISCO886VA-K9,CISCO 886VA INTEGRATED SERVICE
+CISCO891F-K9,CISCO891F-K9,Cisco 891F Gigabit Ethernet security router with SFP
+CISCO891W-AGN-A-K9,,Cisco 891 GigaE SecRouter w/
+Cisco UCSB-B200-M6 CONFIG #S27542,Cisco UCSB-B200-M6 CONFIG #S27542,"Cisco Blade Server - REFURBISHED
+Includes:
+Qty 2 - Intel Xeon‑Gold 6330N 2.2GHz 28‑core
+1TB RAM (32GB DIMMS)
+Qty. 2 - 240 GB M.2 Boot SATA Intel SSD
+Qty. 1 - UCS-M2-HWRAID in RAID 1
+Qty. 1 - UCSB-MLOM-40G-04
+NO OS Included"
+CISCO UCS C240 M6SX CONFIG #S21179,UCS C240 M6SX,"Cisco UCS C240 M6 - rack-mountable 
+
+SFF Rack Server - REFURBISHED
+1 year warranty
+
+Includes:
+
+Qty. 1 - Intel(R) Xeon(R) Gold 6354
+Qty. 2 - UCS-MR-X64G2RW
+Qty. 1 - Cisco UCS VIC 1467
+Qty. 1 - Cisco 6Gb/s M.2 SATA Raid Controller
+Qty. 2 - UCS-M2-240GB
+Qty. 2 - UCSC-PSU1-1600W"
+Cisco UCSC-C220-M5SX CONFIG#S23671,Cisco UCSC-C220-M5SX CONFIG#S23671,"Rack Server - REFURBISHED
+1 year warranty
+
+Includes:
+
+Qty. 2 - Intel Xeon Gold 6234 3.3GHz 8-Core Processors
+512GB Memory
+Qty. 1 - Cisco 12G SAS RAID Controller
+Qty. 2 - Cisco 240GB 6G SATA SSD Hard Drives
+Qty. 1 - UCS Intel i350 Quad-Port 1GBase-T mLOM NIC
+Qty. 1 - Intel X710 Quad-Port 10G SFP+ Adapters
+Qty. 2 - AC Power Supplies
+Qty. 1 - Rail Kit
+
+NO OS INCLUDED
+."
+CK-2960-24TC-L,CK-2960-24TC-L,INTERNAL AC POWER SUPPLY FOR CISCO
+CK-VG224-RACK,,"CISCO VG224 19"" RACK MOUNT KIT"
+CLK-7600=,CLK-7600=,"Spare Clock card for CISCO7603,"
+CMICR-4PC,CMICR-4PC,Cisco Catalyst Micro Switches CMICR-4PC - Switch - 4 x 10/100/1000 (4 PoE+) + 1 x Gigabit SFP (uplink) + 1 - wall-mountable
+C-NIM-1X,C-NIM-1X,"Cisco NIM Module 1-port 10G SFP/SFP+ with MACSec
+"
+CP-3905,,"Cisco Unified SIP Phone 3905 - VoIP phone - SIP, RTCP - charcoal"
+CP-6821-3PCC-K9,,"Cisco 6821 Phone for MPP, Grey"
+CP-6825-3PC-BUN-NA,CP-6825-3PC-BUN-NA,"Cisco IP DECT Bundle, Handset and Base, MPP, US and CAN"
+CP-6825-BAT,CP-6825-BAT,CISCO IP DECT BATTERY FOR 6825 PHONE
+CP-6851-3PCC-K9,CP-6851-3PCC-K9,"Cisco 6851 Phone for MPP, Grey"
+CP-68KEM-3PCC,CP-68KEM-3PCC,CISCO IP PHONE 6800 KEY EXPANSION
+CP-6901-C-K9,,VoIP phone - SCCP - charcoal
+CP-6901-C-K9=,CP-6901-C-K9=,"Cisco UC Phone 6901, Charcoal,"
+CP-6911-C-K9=,CP-6911-C-K9=,"Cisco UC Phone 6911, Charcoal,"
+CP-6921-C-K9=,,"Cisco Unified IP Phone 6921,"
+CP-6941-C-K9=,CP-6941-C-K9=,"Cisco Unified IP Phone 6941,"
+CP-6945-C-K9=,CP-6945-C-K9=,CISCO UC PHONE 6945 CHARCOAL
+CP-7800-FS,CP-7800-FS,Cisco 7800 Series Spare Footstand
+CP-7800-HS-CORD,,Cisco spare handset cord
+CP-7800-HS-HOOK,,HANDSET HOOK UC PHONE 7800
+CP-7800-WMK,,Cisco wall mount kit for 7821 and 7841 Phone
+CP-7811-FS,CP-7811-FS,Footstand for IP phone 7811
+CP-7811-K9,,"Cisco IP Phone 7811 - VoIP phone - SIP, SRTP"
+CP-7811-WMK,,WALLMOUNT KIT - CISCO IP PHONE 7811
+CP-7821-3PCC-K9,,CISCO IP Phone 7821 With Multiplatforn Phone Firmware
+CP-7821-K9,,"Cisco IP Phone 7821 - VoIP phone - SIP, SRTP - 2 lines"
+CP-7832-K9,,"Cisco IP Conference Phone 7832 - Conference VoIP phone - 6-way call capability - SIP, SDP - smoke"
+CP-7841-3PCC-K9,,"Cisco 7841 IP Phone - Corded - Tabletop, Wall Mountable - VoIP - 2 x Network (RJ-45) - PoE Ports"
+CP-7841-K9,,"Cisco IP Phone 7841 - VoIP phone - SIP, SRTP - 4 lines"
+CP-7861-K9,,"Cisco VoIP phone - SIP, SRTP - 16 lines - charcoal"
+CP-7861-WMK,,WALLMOUNT KIT FOR CISCO IP 7861
+CP-7906G,CP-7906G,Cisco IP Phone 7906G
+CP-7911G,CP-7911G,Cisco IP Phone 7911G
+CP-7912G,CP-7912G,CISCO IP PHONE 7912 SERIES
+CP-7914,CP-7914,CISCO 14 BUTTON EXPANSION MODULE
+CP-7915=,CP-7915=,7915 IP Phone Grayscale Expansion
+CP-7916,,7916 IP PHONE COLOR EXPANSION
+CP-7921G-A-K9,CP-7921G-A-K9,CISCO 7921G FCC
+CP-7925G-A-K9,,Cisco 7925G FCC; CM/CME UL Reqd;
+CP-7926G-W-K9,CP-7926G-W-K9,CISCO 7926G WORLD MODE; CCM/CCME UL
+CP-7931G,CP-7931G,Cisco IP phone 7931G
+CP-7936,CP-7936,IP CONF. STATION
+CP-7936-MIC-KIT=,CP-7936-MIC-KIT=,"Microphone Kit, for 7936"
+CP-7937G,CP-7937G,Cisco IP Conference Station 7937
+CP-7937-MIC-KIT,CP-7937-MIC-KIT,Microphone Kit for 7937
+CP-7940,CP-7940,CISCO 7940 PHONE
+CP-7940G,CP-7940G,Cisco 7940G IP Phone
+CP-7941G,CP-7941G,Cisco 7941G IP Phone
+CP-7941G-GE,CP-7941G-GE,Cisco 7941G-GE IP Phone
+CP-7942G,CP-7942G,Cisco Unified IP Phone 7942
+CP-7945G,CP-7945G,"Cisco Unified IP Phone 7945, Gig"
+CP-7960,CP-7960,CISCO 7960 IP PHONE
+CP-7960G,CP-7960G,CISCO 7960G IP PHONE
+CP-7961G,CP-7961G,CISCO 7961 IP PHONE
+CP-7961G-GE,CP-7961G-GE,CISCO 7961G GIGABIT
+CP-7962G,CP-7962G,Cisco Unified IP Phone 7962
+CP-7965G,CP-7965G,"Cisco Unified IP Phone 7965, Gig"
+CP-7970G,CP-7970G,CISCO IP PHONE 7970G
+CP-7975G,CP-7975G,"Cisco Unified IP Phone 7975, Gig"
+CP-800-USBCH,CP-800-USBCH,CISCO 800 USB CABLE WITH WW WALL CHARGER
+CP-840-BUN-K9,,"Cisco 840 WW Phone, Battery, Cable, Charger"
+CP-840-K9,CP-840-K9,"Cisco Webex 840 - Smartphone - RAM 3 GB / Internal Memory 32 GB - 4"" - 800 x 480 pixels - rear camera 8 MP - front camera 2 MP"
+CP-860-BUN-K9,CP-860-BUN-K9,"Cisco 860 WW Phone, Battery, Cable, Charger"
+CP-860-K9,,Cisco 860 WW Phone and Battery Only
+CP-8800-A-KEM,,Cisco IP Phone 8800 - Key expansion module for VoIP phone
+CP-8800-A-KEM-3PC,CP-8800-A-KEM-3PC,"Cisco IP Phone 8800 - Expansion module for VoIP phone - for IP Phone 8851, 8861"
+CP-8800-B-BEZEL,,BLACK BEZEL FOR CISCO IP PHONE
+CP-8800-BEKEM-WMK,,Cisco 8800 Wall Mount Kit for Single CP-BEKEM 
+CP-8800-FS=,,SPARE FOOT STAND FOR CISCO 8800
+CP-8800-VIDEO-WMK,,TELEPHONE WALL MOUNT KIT - FOR
+CP-8800-V-KEM,,Cisco IP Phone 8800 Key Expansion Module - 28 Button - 3.5-inch graphical (TFT) color displays - 48 VDC
+CP-8800-WMK,,Cisco Wall Mount Kit for 8800 Phone
+CP-8811-K9,,"Cisco IP Phone 8811 - VoIP phone - SIP, RTCP, RTP, SRTP, SDP - 5 lines"
+CP-8821-EX-K9,CP-8821-EX-K9,"Cisco Unified Wireless IP Phone 8821-EX - Cordless extension handset - with Bluetooth interface - IEEE 802.11a/b/g/n/ac (Wi-Fi) - SIP - 6 lines
+"
+CP-8821-K9,,Cisco Unified Wireless IP Phone
+CP-8821-K9-BUN,,"Cisco Unified Wireless IP Phone 8821, World Mode Bundle - Includes: CP-8821-K9, CP-BATT-8821 and CP-PWR-8821-NA"
+CP-8831-BASE-S,,SPARE CISCO IP PHONE 8831 SPEAKER
+CP-8831-DC-CBL,CP-8831-DC-CBL,Cisco 8831 Daisy Chain Cable
+CP-8831-DCU-S,,SPARE CISCO 8831 DISPLAY CONTROL
+CP-8831-K9,,Cisco Unified IP Conference Phone 8831
+CP-8831-MIC-BATT,,CISCO MICROPHONE BATTERY X 2
+CP-8831-MIC-WRLS,,WIRELESS MICROPHONE KIT 8831
+CP-8832-3PCC-K9,,Cisco IP Conference Phone 8832 - Conference VoIP phone - SIP - charcoal (includes CP-8832-POE)
+CP-8832-ETH=,,Cisco - Power adapter - AC 100-240 V - for IP Conference Phone 8832
+CP-8832-EU-K9,,8832 BASE IN CHARCOAL COLOR FOR APAC EMEA AND AUSTRALIA
+CP-8832-K9,,Cisco IP Conference Phone 8832 - Conference VoIP phone - SIP - charcoal (includes CP-8832-POE)
+CP-8832-MIC-WIRED,,Cisco IP Conference Phone 8832 Wired Microphone Kit in silver color for worldwide use -Kit includes two wired microphones
+CP-8832-MIC-WLS,,Cisco Wireless Microphone Kit - Microphone (pack of 2) - for IP Conference Phone 8832
+CP-8832-NR-K9,,CISCO 8832 NO RADIO SPARE
+CP-8832-POE,,8832 POE PWR OVER ENET ACCS SPARE
+CP-8832-PWR,,CP-8832-PWR= CISCO CP8832 POWER
+CP-8832-USB-CAB,CP-8832-USB-CAB,Cisco 8832 Phone USB-C Cable Spare
+CP-8841-3PCC-K9,CP-8841-3PCC-K9,"Cisco IP Phone 8841 - VoIP phone - SIP, RTCP, RTP, SRTP, SDP - 5 lines"
+CP-8841-K9,,"Cisco IP Phone 8841 - VoIP phone - SIP, RTCP, RTP, SRTP, SDP - 5 lines"
+CP-8841-W-K9,,CISCO IP PHONE 8841 - VOIP PHONE
+CP-8845-3PW-NA-K9,,CISCO IP PHONE 8845 - IP VIDEO PHNE
+CP-8845-K9,,"Cisco IP Phone 8845 - IP video phone - with digital camera, Bluetooth interface - SIP, SDP - 5 lines - charcoal"
+CP-8845-W-K9,,"CISCO IP PHONE 8845, WHITE"
+CP-8851-3PCC-K9,,"Cisco IP Phone 8851 - VoIP phone - SIP, RTCP, RTP, SRTP, SDP - 5 lines - charcoal"
+CP-8851-K9,,"Cisco IP Phone 8851 - VoIP phone - SIP, RTCP, RTP, SRTP, SDP - 5 lines"
+CP-8851-W-K9,,CISCO IP PHONE 8851 WHITE
+CP-8861-3PCC-K9,,CISCO IP PHONE 8861 WITH MULTI
+CP-8861-K9,,"Cisco IP Phone 8861 - VoIP phone - IEEE 802.11a/b/g/n/ac (Wi-Fi) - SIP, RTP, SDP - 5 lines - charcoal"
+CP-8865-3PCC-K9,CP-8865-3PCC-K9,Cisco 8865 IP Phone with Multiplatform Firmware
+CP-8865-K9,,"Cisco IP Phone 8865 - IP video phone - with digital camera, Bluetooth interface - IEEE 802.11a/b/g/n/ac (Wi-Fi) - SIP, SDP - 5 lines - charcoal"
+CP-8875-K9,,"Cisco Video Phone 8875 - IP video phone - with digital camera, Bluetooth interface with caller ID - IEEE 802.11a/b/g/n/ac (Wi-Fi) / Bluetooth 4.2 LE - SIP, RTCP, SRTP, SDP - multiline - carbon black"
+CP-8945-K9,,CISCO IP PHONE 8945 STANDARD HNDSET
+CP-8961-C-K9=,,"Cisco Unified IP Endpoint 8961,"
+CP-9951-C-CAM-K9=,CP-9951-C-CAM-K9=,"Cisco Unified IP Phone 9951,"
+CP-9951-C-K9=,CP-9951-C-K9=,Cisco Unified IP Phone 9951 Standard - VoIP phone - SIP - multiline - charcoal gray
+CP-9971-C-CAM-K9=,CP-9971-C-CAM-K9=,"Cisco Unified IP Phone 9971,"
+CP-ADA-C-6900,,CISCO ADA NON-LOCKABLE WALL MOUNT
+CPAK-100G-LR4,,"Cisco Transceiver module, 10km SMF"
+CPAK-100G-SR4,CPAK-100G-SR4,"Cisco - CPAK transceiver module - 100 Gigabit Ethernet - 100GBase-SR4 - MPO multi-mode - up to 328 ft - 850 nm
+
+"
+CP-BATT-7921G,,CISCO BATTERY F/7921G STD
+CP-BATT-7921G-EXT-NC,,"CISCO COMPATIBLE 7921G BATTERY, EXT"
+CP-BATT-7925G-EXT=,,"Cisco 7925G Battery, Extended"
+CP-BATT-8821,,"Cisco 8821 Battery, Extended"
+CP-BCLIP-8821,CP-BCLIP-8821,"Cisco - Belt clip set for wireless VoIP phone - for IP Phone 8821; Unified Wireless IP Phone 8821, 8821-EX"
+CP-BDOOR-8821=,,CISCO DOOR
+CP-BEKEM,,Cisco IP Phone 8800 Key Expansion Module - 18 physical buttons (36 using page keys)
+CP-CAM-C=,,Cisco IP Camera for 9900 series
+CP-CASE-7921G=,,Cisco 7921G Leather Carry Case
+CP-CASE-7925G=,,Cisco 7925G Leather Carry Case
+CP-CKEM-C=,,Cisco Unified IP Color Key Expansion Module Charcoal
+CP-DOUBLFOOTSTAND=,,"Footstand kit for 2 7914s, 7915s,"
+CP-DSKCH-7921G-BUN,,"Cisco 7921G Desk Top Charger, Power"
+CP-DSKCH-7925G-BUN,,Cisco CP-7925G Desktop Charger
+CP-DSKCH-8821,,Cisco Desktop Charger - Charging stand - for IP Phone 8821
+CP-DSKCH-8821-BUN,,Cisco Desktop Charger - Charging stand - for IP Phone 8821
+CP-DX-CORD=,,12' Handset Cord (Black)
+CP-DX-HS,,HANDSET 7800 8800 DX600 SERIES
+CP-HANDSET=,,Handset for 7900 series phones
+CP-HANDSET-8800,CP-HANDSET-8800,Cisco 7800/8800 Series Replacement Handset
+CP-HANDSET-CORD,,CISCO 8800 spare handset cord
+CP-HANDSET-CORD-25,CP-HANDSET-CORD-25,Gray 25FT Handset Cord
+CP-HANDSET-SLIM-C,CP-HANDSET-SLIM-C,"CISCO Handset for 8941,8945, Cius Phones, Slimline, Phantom Grey"
+CP-HANDSET-STD-C,,HANDSET - FOR UNIFIED IP PHONE 8945
+CP-HOLSTER-7925G=,,Cisco 7925G Belt Holster
+CP-HOLSTER-8821,,CISCO 8821 BELT HOLSTER
+CP-HS-W-531-RJ,CP-HS-W-531-RJ,Cisco 531 Wired Single - Headset - on-ear - wired
+CP-HS-WL-561-M-US,,Cisco 561 Wireless Single - Headset - on-ear - convertible - DECT 6.0 - wireless - with Multibase Station
+CP-HS-WL-561-S-US,CP-HS-WL-561-S-US,Cisco 561 Wireless Single - Headset - on-ear - convertible - DECT 6.0 - wireless - with Standard Base Station
+CP-HS-WL-562-M-US,,Cisco 562 Wireless Dual - Headset - on-ear - DECT 6.0 - wireless - with Multibase Station
+CP-HS-WL-562-S-US,,562 WIRELESS STEREO HEADSET WITH
+CP-HS-W-USBA,CP-HS-W-USBA,"Headset adapter - for Cisco 531 Wired Single, 532 Wired Dual"
+CP-HS-W-YQD,CP-HS-W-YQD,"Cisco Y Trainer - Headset cable - Quick Disconnect - for Cisco 531 Wired Single, 532 Wired Dual"
+CP-LCASE-8821,,CISCO 8821 LEATHER CARRY CASE
+CP-LCKNGWALLMNT2=,,Universal Locking Wallmount Kit for
+CP-LCKNGWALLMOUNT=,,"Locking Wallmount Kit for the 7910,"
+CP-MCHGR-7921G-BUN,,"Cisco 7921G Multi-Charger, Power"
+CP-MCHGR-7925G=,,Cisco 7925G Multi-Charger
+CP-MCHGR-7925G-BUN,,"Cisco 7925G Multi-Charger, Power"
+CP-MCHGR-8821-BUN,,"Cisco Desktop Multi-charger - Charging stand, power supply, AC power cord- for IP Phone 8821"
+CP-MCHGR-8821-WMK,,CISCO 8821 MULTI-CHARGER WALL MOUN
+CP-MIC-WIRED-S,,CISCO 8831 WIRED MICROPHONE KIT
+CP-PWR-7921G-NA,,CISCO 7921G POWER SUPPLY - N/A
+CP-PWR-7925G-NA=,,Cisco 7925G Power Supply for North
+CP-PWR-7925G-NA-3P,,CISCO CP-PWR-7925G-NA= 7925G AC POE
+CP-PWR-8821-CE,,CISCO POWER ADAPTER FOR 8821. INCL.
+CP-PWR-8821-NA=,,"Cisco Wireless IP Phone 8821 Power Supply for North America, includes power cord and power adapter"
+CP-PWR-ADPT-3-NA,CP-PWR-ADPT-3-NA,Cisco Power Adapter 3 with North America Clip
+CP-PWR-CORD-NA=,,Power cable - IEC 60320 C13 to NEMA 6-15 (M) - 6 ft - North America
+CP-PWR-CUBE,,CISCO IP PHONE POWER CUBE
+CP-PWR-CUBE-3,,IP Phone power transformer for the
+CP-PWR-CUBE-4=,,Cisco Unified IP Endpoint Power Cube 4 - Power adapter
+CP-PWR-CUBE-6,,Cisco Power Cube
+CP-PWR-DC7925G-NA=,,CISCO UNIFIED WIRELESS IP PHONE 79)
+CP-PWR-DC8821-NA,,Cisco 8821 Desk Top Charger Power Supply For North America
+CP-SINGLFOOTSTAND=,,"Footstand kit for single 7914,"
+CP-WALLMOUNTKIT=,,Non-Locking Wall Mount Kit for
+CP-WB-HANDSET,CP-WB-HANDSET,Cisco Unified Wideband Handset
+CP-WMK-C-6900=,,Charcoal Locking Wallmount Kit for
+CS046-2,,Screws for Cisco 8800 Series Button Key Expansion Module (Qty 2)
+CSACS-1121-K9,,CISCO SECURE ACCESS CONTROL SYSTEM
+CS-BARPRO-K9,CS-BARPRO-K9,"Cisco Room Bar Pro, First Light"
+CTS-CAM-P60,CTS-CAM-P60,Conference camera - color - 1920 x 1080 - HDMI - LAN 10/100 - AC 120/230 V - DC 12 V
+CVPN3005-E1,CVPN3005-E1,CISCO SYSTEMS VPN 3000 CONCENTRATO
+CVR-CFP-4SFP10G,,CISCO FOURX CONVERTER MODULE
+CVR-QSFP28-SFP25G,CVR-QSFP28-SFP25G,100G to SFP25G adapter
+CVR-QSFP-SFP10G,,Cisco - Network adapter - SFP/SFP+ to QSFP
+CVR-X2-SFP,,Cisco TwinGig Converter Module
+CVR-X2-SFP10G=,,X2 to SFP+ Adaptor module
+CW9164I-B,,"Cisco Catalyst CW9164I Tri Band IEEE 802.11ax 7.49 Gbit/s Wireless Access Point - 2.40 GHz, 5 GHz, 6 GHz - Internal - MIMO Technology - 1 x Network (RJ-45) - 2.5 Gigabit Ethernet - Bluetooth 5.1"
+CW9164I-MR,CW9164I-MR,"Catalyst 9164I AP (W6E, tri-band 4x4) w/Merak 2048 MB DRAM support IEEE 802.3ab/af/at/bt IEEE 802.11a/b/g/n/ac/ax /h/d processor and cellular technology"
+CW9166I-B,,"Cisco Catalyst 9166I - wireless access point - Bluetooth, 802.11a/b/g/n/ac/ax (Wi-Fi 6E)"
+CWDM-SFP-1510,CWDM-SFP-1510,Cisco 1000Base-CWDM SFP Module - 1 x 1000Base-X
+CWDM-SFP-1610,CWDM-SFP-1610,"Cisco CWDM SFP - SFP (mini-GBIC) transceiver module - GigE, 2Gb Fibre Channel - CWDM - LC/PC single-mode - 1610 nm - for Catalyst 3560, 3560E, 3560G, 3560V2, 3560X"
+DCJ2804-01P,,7200 AC POWER SUPPLY
+DCJ2902-01P,,CISCO 341-0226-01 AC POWER SUPPLY
+DP-9800-KEM,DP-9800-KEM,"Cisco - Key expansion module for VoIP phone - 20 keys, 2 pages - carbon black"
+DP-9800-WMK,DP-9800-WMK,Cisco Desk Phone 9800 Wall Mount Kit
+DP-9841-K9,DP-9841-K9,"Cisco Desk Phone 9841 - VoIP phone - with Trusted Platform Module (TPM) 2.0 with caller ID/call waiting - SIP, RTCP, RTP, SRTP, SDP - 4 lines - carbon black"
+DP-9851-K9,,"Cisco Desk Phone 9851 - VoIP phone - with Trusted Platform Module (TPM) 2.0 with caller ID/call waiting - SIP, RTCP, RTP, SRTP, SDP - 46 lines - carbon black"
+DP-9861-K9,DP-9861-K9,Cisco Desk Phone 9861 - Conference Call Capability - LCD Display - color - Carbon Black
+DP-9871-K9,DP-9871-K9,"DP-9871 - Telephone - Conference Call Capability - LCD Display - Carbon Black - Gigabit Ethernet, Bluetooth, Wi-Fi"
+DS-9134G-1K9,," Cisco MDS 9134 24-Port Multilayer Fabric Switch with VSANs, PortChannels, Cisco Fabric Manager, 2x10G License pre-installed, 2 copper X2 CX4 transceivers, and 1 copper cable. Must be ordered as a pair of units to enable 48-ports"
+DS-9SLOT-FAN,,CISCO MDS 9509 FAN TRAY
+DS-C24-300AC,,CISCO MDS 9124 POWER SUPPLY
+DS-C32S-FAN-E,DS-C32S-FAN-E,"Cisco MDS 9132T FAN Tray, Port Side Exhaust"
+DS-C32S-FAN-I,DS-C32S-FAN-I,MDS 32G SWITCH FAN TRAY PORT SIDE INTAKE
+DS-C48S-300AC,,MDS 9148S AC 300W POWER SUPPLY
+DS-C9132T-K9,,CISCO MDS 9132T 32-GBPS 32-PORT
+DS-C9148-48P-K9,,CISCO MDS 9148 MULTILAYER FABRIC
+DS-C9148D-8G32P-K9,,CISCO MDS 9148 48-PORT MULTILAYER
+DS-C9148S-12PK9,,MDS 9148S 16G FC SWCH W/ 12 ACTIVE
+DS-C9148S-K9,,CISCO MDS 9148S 16G MULTILAYER FAB
+DS-C9148T-48PETK9,DS-C9148T-48PETK9,MDS 9148T 32G FC SWITCH W/ 48 ACTIVE PORTS +32G SW EXHAUST
+DS-C9148T-48PITK9,DS-C9148T-48PITK9,Cisco MDS 9148T - switch - 48 ports - managed - rack-mountable
+DS-C9222I-K9,,MDS 9222I 18PT FC 4PT GE
+DS-C9509,,CISCO MDS 9509
+DS-CAC-3000W,,MDS 9500 SRS 3000W AC PWR
+DS-CAC-650W-E,,650W AC PSU W/ PS EXHAUST
+DS-CAC-650W-I,DS-CAC-650W-I,CISCO - POWER SUPPLY - HOT-PLUG - 650 WATT
+DS-CAC-845W,,CISCO DS-CAC-845W DCJ8452-01P P/S
+DS-SFP-FC16G-SW,,CISCO 16-GBPS FIBRE CHANNEL SFP
+DS-SFP-FC32G-LW,,"32 Gbps Fibre Channel LW SFP+, LC"
+DS-SFP-FC32G-SW,,"Cisco 32 Gbps Fibre Channel SW SFP+, LC"
+DS-SFP-FC4G-SW,,4 GBPS FIBRE CHANNEL-SW SFP LC
+DS-SFP-FC8G-SW,,8 GBPS FIBRE CHANNEL SW SFP+ LC
+DS-SFP-FCGE-SW,,DS-SFP-FCGE-SW 1/2G FIBRE CHANNEL P
+DS-X9124,,4 PORT 1/2/4-GBPS FIRBE CHANNEL
+DS-X9224-96K9,,24 PORT 8GBPS FC-SWITCH MODULE
+DS-X9530-SF2AK9,,MDS 9500 SERIES SUPERVISOR-2A
+E100S-SSD-480G,,CISCO - SOLID STATE DRIVE
+EHWIC-1GE-SFP-CU,,EHWIC 1PORT DUAL MODE SFP 100M/1G
+EHWIC-4G-LTE-VZ,,CISCO LTE WIRELESS WAN ENHANCED
+EHWIC-D-8ESG-P,,EHWIC-D-8ESG-P HWIC
+EM3-HDA-8FXS/DID,EM3-HDA-8FXS/DID,Cisco High Density Analog and Digital Extension Module for Voice and Fax - voice / fax module
+EM3-MEM-16G-NC,,CISCO COMPATIBLE - DDR4 - MODULE
+EM3-MEM-32G,,CISCO UCS - DDR4 - MODULE - 32 GB
+EM-HDA-8FXS,EM-HDA-8FXS,Cisco EM-HDA-8FXS 8-port voice/fax expansion module
+EPA-10X10GE,,CISCO ASR 1000 SERIES ETHERNET PORT
+EV8841,EV8841,"Cisco IP Phone 8841 - VoIP phone - SIP, RTCP, RTP, SRTP, SDP - 5 lines"
+EV8851,EV8851,CISCO UC PHONE 8851 - IP Phone - full-duplex speakerphone - five programmable line keys - Hearing Aid Compatible - WVGA display - POE
+EVM-HD-8FXS/DID,EVM-HD-8FXS/DID,Cisco - voice / fax module
+Faceplate WS-C3850-12X48U-L,Faceplate WS-C3850-12X48U-L,Faceplate for WS-C3850-12X48U-L 
+FAN-T1,FAN-T1,"Cisco - Fan unit - for Catalyst 3650-24, 3650-48"
+FAN-T2,FAN-T2,Fan module for Cisco 9200 / 9300
+FET-10G,,10GBASE SR FABRIC EXTENDER SFP+
+FET-40G,,40GBASE QSFP EXT
+FL-4320-BOOST-K9,FL-4320-BOOST-K9,Performance Boost license for ISR 4321
+FL-4330-BOOST-K9,FL-4330-BOOST-K9,Cisco IOS Booster Performance - License
+FL-44-BOOST-K9,FL-44-BOOST-K9,CISCO IOS BOOSTER PERFORMANCE - LICENSE - 1 LICENSE
+FL-44-HSEC-K9,FL-44-HSEC-K9,U.S. EXPORT RESTRICTION COMPLIANCE LICENSE FOR 4400 SERIES
+FLSA1-1X-2.5-20G,FLSA1-1X-2.5-20G,2.5G TO 20GBPS UPGRADE LICENSE
+FL-VPERF-4P-100,FL-VPERF-4P-100,Cisco IOS - IP Security Plus - License - 100 Mbps
+FPR1010-ASA-K9,,Cisco FirePOWER 1010 ASA - Firewall - desktop
+FPR1010-NGFW-K9,,Cisco FirePOWER 1010 Next-Generation Firewall - Firewall - desktop
+FPR1120-NGFW-K9,,Cisco FirePOWER 1120 Next-Generation Firewall - Firewall - 1U - rack-mountable
+FPR1140-ASA-K9,,Cisco FirePOWER 1140 ASA - Firewall - front to back airflow - 1U - rack-mountable
+FPR1150-ASA-K9,,Cisco FirePOWER 1150 ASA - Firewall - 1U - rack-mountable
+FPR1K-DT-RACK-MNT,,CISCO - RACK MOUNTING KIT - FOR
+FPR2110-NGFW-K9,,Cisco FirePOWER 2110 NGFW - Firewall - 1U - rack-mountable
+FPR2120-NGFW-K9,FPR2120-NGFW-K9,Cisco FirePOWER 2120 NGFW Appliance - 1U - rack-mountable
+FPR2130-NGFW-K9,FPR2130-NGFW-K9,Cisco FirePOWER 2130 NGFW - Firewall - 1U - rack-mountable - with NetMod Bay
+FPR2140-ASA-K9,FPR2140-ASA-K9,Cisco FirePOWER 2140 ASA - Security appliance - 1U - rack-mountable - with NetMod Bay
+FPR2K-SLIDE-RAILS,FPR2K-SLIDE-RAILS,FIREPOWER 2000 SLIDE RAIL KIT
+FPR3105-ASA-K9,FPR3105-ASA-K9,"Cisco Secure Firewall 3105 ASA Appliance, 1U "
+FPR3110-ASA-K9,,"Cisco Secure Firewall 3110 ASA Appliance, 1U"
+FPR3K-PWR-AC-400,FPR3K-PWR-AC-400,Cisco Secure Firewall 3K Series 400W AC Power Supply
+FPR4110-NGFW-K9,,DUAL A/C POWER
+FPR4K-NM-8X10G,,Cisco FirePOWER - Network adapter - 10 Gigabit SFP+ x 8
+FPR4K-PWR-AC-1100,FPR4K-PWR-AC-1100,Cisco - power supply - 1100 Watt
+FPR9K-NM-4X40G,,Cisco FIREPOWER 9000 SERIES 4PORT QSFP+ NTWK MODULE
+FPR9K-SUP,FPR9K-SUP,Cisco Supervisor - Control processor - 8 ports - 10 GigE - plug-in module - for FirePOWER 9000
+FPR-C9300-AC,FPR-C9300-AC,Cisco FirePOWER 9300 - Security appliance - 3U - rack-mountable
+FPR-NM-8X10G,,EXPANSION MODULE - 10 GIGABIT SFP+
+GLC-BX80-D-I,GLC-BX80-D-I,Cisco - SFP (mini-GBIC) transceiver module - 1GbE
+GLC-BX80-U-I,GLC-BX80-U-I,"Cisco - SFP (mini-GBIC) transceiver module - 1GbE
+"
+GLC-BX-D,,"1000BASE-BX SFP, 1490NM"
+GLC-BX-U,,"1000BASE-BX SFP, 1310NM"
+GLC-EX-SMD,GLC-EX-SMD,Cisco - SFP (mini-GBIC) transceiver module - GigE - 1000Base-EX - LC/PC single-mode - up to 24.9 miles - 1310 nm
+GLC-FE-100FX,,100BASE-FX SFP  for FE port
+GLC-FE-100FX-RGD,,100Base-FX Multi ModeRugged SFP
+GLC-FE-100LX,,100BASE-LX SFP  for FE port
+GLC-FE-100LX-RGD,,Cisco Rugged SFP - SFP (mini-GBIC) transceiver module - 100Mb LAN - 100Base-LX - LC single-mode - up to 6.2 miles - 1310 nm
+GLC-GE-100FX=,,100BASE-FX SFP for GE SFP port on
+GLC-GE-DR-LX,GLC-GE-DR-LX,"Cisco 1000BASE-LX 100M Dual Rate SFP transceiver module, 1310nm"
+GLC-LH-SM,,Cisco 1000BASE-LX/LH SFP Module
+GLC-LH-SMD,,"Cisco - SFP (mini-GBIC) transceiver module - GigE - 1000Base-LX, 1000Base-LH - LC/PC single-mode - up to 6.2 miles - 1310 nm"
+GLC-LX-SM-RGD,,1000Mbps Single Mode Rugged SFP
+GLC-SX-MM,GLC-SX-MM,"GE SFP, LC connector SX transceiver"
+GLC-SX-MMD,,Cisco - SFP (mini-GBIC) transceiver module - GigE - 1000Base-SX - LC/PC multi-mode - up to 0.6 miles - 850 nm
+GLC-SX-MM-RGD,,1000Mbps Multi-Mode Rugged SFP
+GLC-T,,Cisco - SFP (mini-GBIC) transceiver module - GigE - 1000Base-T - RJ-45
+GLC-TE,,Cisco - SFP (mini-GBIC) transceiver module - GigE - 1000Base-T - RJ-45
+GLC-T-RGD,GLC-T-RGD,Cisco - SFP (mini-GBIC) transceiver module - GigE - 1000Base-T / SFP (mini-GBIC) - for Catalyst ESS9300 Embedded Series
+GLC-ZX-SMD,,CISCO 1000BASE-ZX SFP
+GRWIC-4G-LTE-A,GRWIC-4G-LTE-A,"CONNECTED GRID 2G/3G/4G MULTIMODE LTE GRWIC 
+Cisco Wireless Module - 100 Mbit/s for Router"
+GRWIC-4G-LTE-EA,GRWIC-4G-LTE-EA,Cisco Connected Grid 2G/3G/4G Multimode - Wireless cellular modem - 4G LTE - GRWIC - 100 Mbps - AT&T - for Cisco 2010
+GRWIC-D-ES-2S-8PC,,CISCO SYSTEMS ETHERNET SWITCH 8X 10
+HS-W-321Q-C-USB,HS-W-321Q-C-USB,Cisco Headset 321 - Headset - on-ear - wired - USB-A - carbon black
+HS-W-322-C-RJ9,HS-W-322-C-RJ9,Cisco Headset 322 - Headset - on-ear - wired - RJ-9 - carbon black

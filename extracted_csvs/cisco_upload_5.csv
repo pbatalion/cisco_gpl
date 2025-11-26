@@ -1,0 +1,276 @@
+Part Number,Product Description,Unit List Price
+WS-C3650-48FQ-S,Cisco Catalyst 3650 48 Port Full PoE 4x10G Uplink IP Base,25303.68
+WS-C3650-48FQM-E,"Cisco Catalyst 3650 48Port Mini, 4x10G Uplink, IP Services",32843.98
+WS-C3650-48FS-E,^Cisco Catalyst 3650 48 Port Full PoE 4x1G Uplink IP Services,33026.23
+WS-C3650-48FS-L,^Cisco Catalyst 3650 48 Port Full PoE 4x1G Uplink LAN Base,16798.23
+WS-C3650-48FS-S,Cisco Catalyst 3650 48 Port Full PoE 4x1G Uplink IP Base,20609.42
+WS-C3650-48PD-L,Cisco Catalyst 3650 48 Port PoE 2x10G Uplink LAN Base,0.00
+WS-C3650-48PD-S,Cisco Catalyst 3650 48 Port PoE 2x10G Uplink IP Base,21496.62
+WS-C3650-48PQ-L,^Cisco Catalyst 3650 48 Port PoE 4x10G Uplink LAN Base,18791.76
+WS-C3650-48PQ-S,Cisco Catalyst 3650 48 Port PoE 4x10G Uplink IP Base,23678.73
+WS-C3650-48PS-E,^Cisco Catalyst 3650 48 Port PoE 4x1G Uplink IP Services,32118.43
+WS-C3650-48PS-L,^Cisco Catalyst 3650 48 Port PoE 4x1G Uplink LAN Base,0.00
+WS-C3650-48PS-S,Cisco Catalyst 3650 48 Port PoE 4x1G Uplink IP Base,18519.98
+WS-C3650-48TD-L,Cisco Catalyst 3650 48 Port Data 2x10G Uplink LAN Base,14978.75
+WS-C3650-48TQ-L,^Cisco Catalyst 3650 48 Port Data 4x10G Uplink LAN Base,15993.30
+WS-C3650-48TQ-S,Cisco Catalyst 3650 48 Port Data 4x10G Uplink IP Base,19748.22
+WS-C3650-48TS-S,Cisco Catalyst 3650 48 Port Data 4x1G Uplink IP Base,14994.02
+WS-C3750-24PS-S,^Catalyst 3750 24 10/100 PoE + 2 SFP + IPB Image,4982.82
+WS-C3750-24TS-E,^Catalyst 3750 24 10/100 + 2 SFP + IPS Image,6224.63
+WS-C3750-24TS-S,^Catalyst 3750 24 10/100 + 2 SFP + IPB Image,4151.48
+WS-C3750-48PS-E,^Catalyst 3750 48 10/100 PoE + 4 SFP + IPS Image,10900.89
+WS-C3750-48PS-S,^Catalyst 3750 48 10/100 PoE + 4 SFP + IPB Image,8827.75
+WS-C3750-48TS-E,^Catalyst 3750 48 10/100 + 4 SFP + IPS Image,9342.14
+WS-C3750-48TS-S,^Catalyst 3750 48 10/100 + 4 SFP + IPB Image,7268.99
+WS-C3750E-24PD-E,"^Catalyst 3750E 24 10/100/1000 PoE+2*10GE(X2),750W,IPS s/w",0.00
+WS-C3750E-24PD-S,"^Catalyst 3750E 24 10/100/1000 PoE+2*10GE(X2),750W,IPB s/w",0.00
+WS-C3750E-24TD-E,"^Catalyst 3750E 24 10/100/1000+2*10GE(X2),265W,IPS s/w",0.00
+WS-C3750E-24TD-S,"^Catalyst 3750E 24 10/100/1000+2 10GE(X2),265W,IPB s/w",0.00
+WS-C3750E-48PD-SF,"^Catalyst 3750E 48 10/100/1000 PoE+2*10GE(X2),1150W,IPB s/w",0.00
+WS-C3750E-48TD-S,"^Catalyst 3750E 48 10/100/1000+2*10GE(X2),265W,IPB s/w",0.00
+WS-C3750G-12S-E,^Catalyst 3750 12 SFP + IPS Image,13717.04
+WS-C3750G-12S-S,^Catalyst 3750 12 SFP + IPB Image,9144.70
+WS-C3750G-24PS-E,^Catalyst 3750 24 10/100/1000T PoE + 4 SFP + IPS Image,13509.21
+WS-C3750G-24PS-S,^Catalyst 3750 24 10/100/1000T PoE + 4 SFP + IPB Image,8936.86
+WS-C3750G-24T-E,^Catalyst 3750 24 10/100/1000T + IPS Image,11430.87
+WS-C3750G-24T-S,^Catalyst 3750 24 10/100/1000T + IPB Image,6858.52
+WS-C3750G-24TS-E,^Catalyst 3750 24 10/100/1000 + 4 SFP + IPS Image; 1.5RU,11530.22
+WS-C3750G-24TS-E1U,^Catalyst 3750 24 10/100/1000 + 4 SFP + IPS Image; 1RU,12573.96
+WS-C3750G-24TS-S,^Catalyst 3750 24 10/100/1000 + 4 SFP + IPB Image; 1.5RU,7788.58
+WS-C3750G-24TS-S1U,^Catalyst 3750 24 10/100/1000 + 4 SFP + IPB Image; 1RU,8001.61
+WS-C3750G-24WS-S50,Catalyst3750G Integrated WLAN Controller for up to 50 APs,25589.25
+WS-C3750G-48PS-E,^Catalyst 3750 48 10/100/1000T PoE + 4 SFP + IPS Image,26914.50
+WS-C3750G-48PS-S,^Catalyst 3750 48 10/100/1000T PoE + 4 SFP + IPB Image,17769.81
+WS-C3750G-48TS-E,^Catalyst 3750 48 10/100/1000T + 4 SFP + IPS Image,25147.91
+WS-C3750G-48TS-S,^Catalyst 3750 48 10/100/1000T + 4 SFP + IPB Image,16003.22
+WS-C3750V2-24PS-S,Catalyst 3750V2 24 10/100 PoE + 2 SFP Standard Image,5398.49
+WS-C3750V2-24TS-E,Catalyst 3750V2 24 10/100 + 2 SFP Enhanced Image,6848.13
+WS-C3750V2-24TS-S,Catalyst 3750V2 24 10/100 + 2 SFP Standard Image,4567.15
+WS-C3750V2-48PS-S,Catalyst 3750V2 48 10/100 PoE + 4 SFP Standard Image,9866.92
+WS-C3750X-12S-E,^^Catalyst 3750X 12 Port GE SFP IP Services,0.00
+WS-C3750X-12S-S,^^Catalyst 3750X 12 Port GE SFP IP Base,0.00
+WS-C3750X-24P-E,^^Catalyst 3750X 24 Port PoE IP Services,0.00
+WS-C3750X-24P-L,^^Catalyst 3750X 24 Port PoE LAN Base,0.00
+WS-C3750X-24P-S,^^Catalyst 3750X 24 Port PoE IP Base,0.00
+WS-C3750X-24S-E,^^Catalyst 3750X 24 Port GE SFP IP Services,0.00
+WS-C3750X-24S-S,^^Catalyst 3750X 24 Port GE SFP IP Base,0.00
+WS-C3750X-24T-E,^^Catalyst 3750X 24 Port Data IP Services,0.00
+WS-C3750X-24T-S,^^Catalyst 3750X 24 Port Data IP Base,0.00
+WS-C3750X-48P-E,^^Catalyst 3750X 48 Port PoE IP Services,0.00
+WS-C3750X-48P-L,^^Catalyst 3750X 48 Port PoE LAN Base,0.00
+WS-C3750X-48P-S,^^Catalyst 3750X 48 Port PoE IP Base,0.00
+WS-C3750X-48PF-E,^^Catalyst 3750X 48 Port Full PoE IP Services,0.00
+WS-C3750X-48PF-L,^^Catalyst 3750X 48 Port Full PoE LAN Base,0.00
+WS-C3750X-48PF-S,^^Catalyst 3750X 48 Port Full PoE IP Base,0.00
+WS-C3750X-48T-E,^^Catalyst 3750X 48 Port Data IP Services,0.00
+WS-C3750X-48T-S,^^Catalyst 3750X 48 Port Data IP Base,0.00
+WS-C3850-12S-E,^Cisco Catalyst 3850 12 Port GE SFP IP Services,22270.35
+WS-C3850-12S-S,^Cisco Catalyst 3850 12 Port GE SFP IP Base,18577.89
+WS-C3850-12X48U-E,^Cisco Catalyst 3850 48 Port (12 mGig+36 Gig) UPoE IPServices,39024.29
+WS-C3850-12X48U-L,^Cisco Catalyst 3850 48 Port (12 mGig+36 Gig) UPoE LAN Base,22174.77
+WS-C3850-12X48U-S,^Cisco Catalyst 3850 48 Port (12 mGig+36 Gig) UPoE IP Base,25901.45
+WS-C3850-12X48UW-S,^Cisco Catalyst 3850 48 port(12 mGig) UPOE IPB with 5 AP Lic,23205.31
+WS-C3850-12XS-E,^Cisco Catalyst 3850 12 Port 10G Fiber Switch IP Services,33297.90
+WS-C3850-12XS-S,^Cisco Catalyst 3850 12 Port 10G Fiber Switch IP Base,29787.80
+WS-C3850-24P-E,^Cisco Catalyst 3850 24 Port PoE IP Services,18885.54
+WS-C3850-24P-L,^Cisco Catalyst 3850 24 Port PoE LAN Base,10661.68
+WS-C3850-24P-S,^Cisco Catalyst 3850 24 Port PoE IP Base,12278.89
+WS-C3850-24S-S,^Cisco Catalyst 3850 24 Port GE SFP IP Base,37483.40
+WS-C3850-24T-E,^Cisco Catalyst 3850 24 Port Data IP Services,17516.43
+WS-C3850-24T-S,^Cisco Catalyst 3850 24 Port Data IP Base,10894.06
+WS-C3850-24U-S,^Cisco Catalyst 3850 24 Port UPOE IP Base,13138.99
+WS-C3850-24XS-E,^Cisco Catalyst 3850 24 Port 10G Fiber Switch IP Services,51349.71
+WS-C3850-24XS-S,^Cisco Catalyst 3850 24 Port 10G Fiber Switch IP Base,44171.97
+WS-C3850-24XU-E,^Cisco Catalyst 3850 24 mGig Port UPoE IP Services,30268.42
+WS-C3850-24XU-L,^Cisco Catalyst 3850 24 mGig Port UPoE LAN Base,22159.05
+WS-C3850-24XU-S,^Cisco Catalyst 3850 24 mGig Port UPoE IP Base,23457.34
+WS-C3850-48F-E,^Cisco Catalyst 3850 48 Port Full PoE IP Services,36771.54
+WS-C3850-48F-L,^Cisco Catalyst 3850 48 Port Full PoE LAN Base,20193.26
+WS-C3850-48F-S,^Cisco Catalyst 3850 48 Port Full PoE IP Base,23381.13
+WS-C3850-48P-E,^Cisco Catalyst 3850 48 Port PoE IP Services,34953.13
+WS-C3850-48P-L,^Cisco Catalyst 3850 48 Port PoE LAN Base,18461.91
+WS-C3850-48P-S,^Cisco Catalyst 3850 48 Port PoE IP Base,21763.29
+WS-C3850-48T-E,^Cisco Catalyst 3850 48 Port Data IP Services,32437.04
+WS-C3850-48T-L,^Cisco Catalyst 3850 48 Port Data LAN Base,15730.89
+WS-C3850-48T-S,^Cisco Catalyst 3850 48 Port Data IP Base,19215.76
+WS-C3850-48U-E,^Cisco Catalyst 3850 48 Port UPOE IP Services,36645.67
+WS-C3850-48U-L,^Cisco Catalyst 3850 48 Port UPOE LAN Base,20161.78
+WS-C3850-48U-S,^Cisco Catalyst 3850 48 Port UPOE IP Base,23444.08
+WS-C3850-48UW-S,^Cisco Catalyst 3850 48 Port UPOE with 5 AP licenses IP Base,21177.98
+WS-C3850-48XS-E,^Cisco Catalyst 3850 48 Port 10G Fiber Switch IP Services,66336.88
+WS-C3850-48XS-S,^Cisco Catalyst 3850 48 Port 10G Fiber Switch IP Base,51632.60
+WS-C4003,"^Catalyst 4000 Chassis (3-Slot), (1) AC Power Supply,Fan Tray",2001.98
+WS-C4006,,0.00
+WS-C4500X-16SFP+,"Catalyst 4500-X 16 Port 10G IP Base, Front-to-Back, No P/S",28712.27
+WS-C4500X-24X-ES,"Catalyst 4500-X 24 Port 10G Ent. Services, Frt-to-Bk, No P/S",43073.60
+WS-C4500X-24X-IPB,"Catalyst 4500-X 24 Port 10G IP Base, Front-to-Back, No P/S",35892.93
+WS-C4500X-32SFP+,"Catalyst 4500-X 32 Port 10G IP Base, Front-to-Back, No P/S",46378.16
+WS-C4500X-F-32SFP+,"Catalyst 4500-X 32 Port 10G IP Base, Back-to-Front, No P/S",50243.87
+WS-C4503-E,"^Cat4500 E-Series 3-Slot Chassis, fan, no ps",1383.11
+WS-C4506,"^Catalyst 4500 Chassis (6-Slot),fan, no p/s",5190.65
+WS-C4506-E,"^Cat4500 E-Series 6-Slot Chassis, fan, no ps",6705.25
+WS-C4507R,"^Catalyst 4500 Chassis (7-Slot),fan, no p/s, Red Sup Capable",10386.50
+WS-C4507R+E,"^Catalyst4500E 7 slot chassis for 48Gbps/slot, fan, no ps",9488.77
+WS-C4507R-E,"^^Cat4500 E-Series 7-Slot Chassis, fan, no ps, Red Sup Capable",10386.50
+WS-C4510R+E,"^Catalyst 4500E 10 slot chassis for 48Gbps/slot, fan, no ps",13583.31
+WS-C4510R-E,"^^Cat4500 E-Series 10-Slot Chassis, fan, no ps,Red Sup Capable",12984.43
+WS-C4900M,^Base system with 8 X2 ports and 2 half slots,23277.41
+WS-C4948-10GE,"^Catalyst 4948, optnl sw, 48*10/100/1000+2*10GE(X2), no p/s",12989.63
+WS-C4948-10GE-S,"^Catalyst 4948, IPB s/w, 48*10/100/1000+2*10GE(X2), 1 AC p/s",15587.55
+WS-C4948-E,"^Catalyst 4948, ES s/w, 48-Port 10/100/1000+4 SFP, 1 AC p/s",17146.31
+WS-C6503,"^Cat 6503 Chassis, 3slot, 4RU, No Pow Supply, No Fan Tray",0.00
+WS-C6504-E,"^Catalyst 6500 Enhanced 4-slot chassis,5RU,no PS,no Fan Tray",7639.97
+WS-C6506-E,"^Catalyst 6500 Enhanced 6-slot chassis,12RU,no PS,no Fan Tray",20617.13
+WS-C6506-E-FAN,^Catalyst 6506-E Chassis Fan Tray,683.77
+WS-C6509,"^Cat 6509 Chassis, 9slot, 15RU, No Pow Supply, No Fan Tray",0.00
+WS-C6509-E,"^Catalyst 6500 Enhanced 9-slot chassis,14RU,no PS,no Fan Tray",22278.81
+WS-C6509-E-FAN,^Catalyst 6509-E Chassis Fan Tray,820.94
+WS-C6509-E-RACK=,^Catalyst 6509-E Rack Mount Kit,103.66
+WS-C6509-V-E-FAN,^Catalyst 6509-V-E Chassis Fan Tray,1039.17
+WS-C6513,"Catalyst 6500 13-slot chassis,20RU,no PS,no Fan Tray",0.00
+WS-C6513-E,"^Enh C6513 Chassis, 13slot, 19RU, No Pow Supply, No Fan Tray",21614.74
+WS-C6513-RACK=,"^Catalyst 6513 Rack Mount Kit and Cable Organizer, Spare",232.78
+WS-C6K-13SLOT-FAN2,,0.00
+WS-C6K-9SLOT-FAN,^Catalyst 6000 Fan Tray for 9-Slot Systems,496.73
+WS-C6K-VTT-E=,Catalyst 6500 E-series VTT Modules,439.21
+WS-CAC-1300W,^EOS: 06/01/06 (See PB #2513) Catalyst 6500 1300W AC Pwr Sup,4151.48
+WS-CAC-2500W,^EOS:01/15/06(PB 2970) Catalyst 6500 2500W AC Power Supply,3117.51
+WS-CAC-3000W,^Catalyst 6500 3000W AC power supply,3117.51
+WS-CAC-4000W-US,^4000Watt AC Power Supply for US (cable attached),5455.64
+WS-CAC-4000W-US=,^4000Watt AC Power Supply for US (cable attached),6197.64
+WS-CAC-6000W,^Cat6500 6000W AC Power Supply,5195.85
+WS-CAC-8700W-E,^Catalyst 6500 8700W Enhanced AC Power Supply,8561.73
+WS-CE500-24TT,"^24 10/100 and 2 10/100/1000BT uplinks, GUI software",797.78
+WS-F6700-DFC3A,^Catalyst 6500 Dist Fwd Card for WS-X67xx modules,7526.25
+WS-F6700-DFC3B,"^Catalyst 6500 Dist Fwd Card, 256K Routes for WS-X67xx",12989.63
+WS-F6700-DFC3CXL,,29876.14
+WS-F6K-48-AF=,"^^^C6k 802.3af PoE & ePoE daughtercard: 6x48x-GETX,6148A-RJ45",2078.34
+WS-F6K-DFC4-E,Cat 6k 80G Sys Daughter Board  DFC4E,10391.70
+WS-F6K-PFC3B,,6235.02
+WS-G5484,^1000BASE-SX  Short Wavelength  GBIC (Multimode only),519.59
+WS-G5486,^1000BASE-LX/LH  long haul  GBIC (singlemode or multimode),1033.97
+WS-G5486=,^1000BASE-LX/LH long haul GBIC (singlemode or multimode),1033.97
+WS-SUP32-10GE-3B,,20783.40
+WS-SUP32-GE-3B,,15587.55
+WS-SUP720,,29096.76
+WS-SUP720-3B,^Catalyst 6500/Cisco 7600 Supervisor 720 Fabric MSFC3 PFC3B,34292.61
+WS-SUP720-3BXL,,51958.50
+WS-SVC-FWM-1,,51958.50
+WS-SVC-FWM-1-K9,"Firewall blade for 6500 and 7600, VFW License Separate",36365.75
+WS-SVC-IDS2-BUN-K9,^600M IDSM-2 Mod for Cat,0.00
+WS-SVC-NAM-2,^Catalyst 6500 Network Analysis Module-2,31169.90
+WS-SVC-WISM-1-K9,,47796.62
+WS-X4004,,0.00
+WS-X4008,Catalyst 4000 AC Power Supply,998.48
+WS-X4012,^EOS:See PB#2391 Cat4003 Supervisor I,7019.48
+WS-X4013,^(EOS-PB2483) Catalyst 4000 Supervisor II,6015.98
+WS-X4013+,"^Catalyst 4500 Supervisor II-Plus (IOS), 2GE,Console(RJ-45)",6229.82
+WS-X4013+10GE,"^Catalyst 4500 Sup II+10GE, 2x10GE (X2) and 4x1GE (SFP)",12036.98
+WS-X4014,^EoS:See PB#2391 Catalyst 4000 Supervisor III (2 GE),15047.48
+WS-X4148-FX-MT,"Catalyst 4500 FE Switching Module, 48-100FX MMF(MTRJ)",19114.50
+WS-X4148-RJ,"^Catalyst 4500 10/100 Auto Module,  48-Ports (RJ-45)",5710.24
+WS-X4148-RJ45V,"^[EOS, See PB 4052] C4500 prestd PoE 10/100 48-Ports RJ45",6015.98
+WS-X4248-RJ21V,"^Catalyst 4500 PoE 802.3af 10/100, 48-Ports (RJ21)",6527.48
+WS-X4248-RJ45V,"^Catalyst 4500 PoE 802.3af 10/100, 48-Ports (RJ45)",7788.58
+WS-X4306-GB,"^Catalyst 4500 Gigabit Ethernet Module, 6-Ports (GBIC)",3112.31
+WS-X4418-GB,"^Catalyst 4500 GE Module, Server Switching 18-Ports (GBIC)",10386.50
+WS-X4424-GB-RJ45,^Catalyst 4500 24-port 10/100/1000 Module (RJ45),3631.90
+WS-X4448-GB-RJ45,Catalyst 4500 48-Port 10/100/1000 Module (RJ45),6229.82
+WS-X45-SUP6-E,"^Catalyst 4500 E-Series Sup 6-E, 2x10GE(X2) w/ Twin Gig",22856.54
+WS-X45-SUP6L-E,"^Catalyst 4500 E-Series Sup 6-E Lite, 2x10GE(X2) w/ Twin Gig",15582.35
+WS-X45-SUP7-E,,25089.72
+WS-X45-SUP7L-E,"^Catalyst 4500 E-Series Supervisor LE, 520Gbps",14340.55
+WS-X45-SUP7L-E/2,"^Catalyst 4500 E-Series Supervisor LE, 520Gbps red",14340.55
+WS-X45-SUP8-E,^Catalyst 4500 E-Series Supervisor 8-E,25095.96
+WS-X45-SUP9-E,Catalyst 4500 E-Series Supervisor 9-E,50960.60
+WS-X4506-GB-T,^Catalyst 4500 6-Port 10/100/1000 PoE or SFP (Optional),3631.90
+WS-X4510E-19CNTR,,0.00
+WS-X4515,"^Catalyst 4500 Supervisor IV (2 GE),Console(RJ-45)",12464.84
+WS-X4516,"^Catalyst 4500 Supervisor V (2 GE),Console(RJ-45)",17141.11
+WS-X4516-10GE,"^Catalyst 4500 Supervisor V-10GE, 2x10GE (X2) and 4x1GE (SFP)",18587.48
+WS-X4548-GB-RJ45,Catalyst 4500 Enhanced 48-Port 10/100/1000 Base-T (RJ-45),5710.24
+WS-X4548-GB-RJ45V=,"^^Catalyst 4500 PoE 802.3af 10/100/1000, 48-Ports (RJ45)",7788.58
+WS-X4548-RJ45V+,"^Catalyst 4500 PoE+ Ready 10/100/1000, 48-Port (RJ45)",9347.33
+WS-X4582+E,,0.00
+WS-X4582-E=,^Catalyst 4510R-E Fan Tray (Spare),514.39
+WS-X4582=,^Catalyst 4510R Fan Tray (Spare),496.73
+WS-X4590-E=,^^Catalyst 4507R-E/4510R-E Fabric Redundancy Module,514.39
+WS-X4590-EX,,0.00
+WS-X4590=,^Catalyst 4507R/4510R Fabric Redundancy Module,296.03
+WS-X4593-E,,0.00
+WS-X4596,,0.00
+WS-X4596-E=,^Catalyst 4506-E Fan Tray (Spare),718.21
+WS-X4597+E=,^Catalyst 4507R+E Fan Tray (Spare),718.21
+WS-X4597-E=,^Catalyst 4507R-E Fan Tray (Spare),514.39
+WS-X4597=,^Catalyst 4507R Fan Tray (Spare),497.48
+WS-X4606-X2-E,Catalyst 4500 E-Series 6-Port 10GbE (X2),17925.68
+WS-X4612-SFP-E,Catalyst 4500 E-Series 12-Port GE (SFP),7164.04
+WS-X4648-RJ45-E,Catalyst 4500 E-Series 48-Port 10/100/1000 (RJ45),6566.52
+WS-X4648-RJ45V+E,^Catalyst 4500 E-Series 48-Port PoE+ Ready 10/100/1000(RJ45),8956.61
+WS-X4648-RJ45V-E,^Catalyst 4500 E-Series 48-Port PoE 802.3af 10/100/1000(RJ45),9866.92
+WS-X4712-SFP+E=,^Catalyst 4500 E-Series 12-Port 10GbE (SFP+),36248.33
+WS-X4724-SFP-E,^Catalyst 4500 E-Series 24-Port GE (SFP),26852.68
+WS-X4748-RJ45-E,^Catalyst 4500 E-Series 48-Port 10/100/1000 Non-Blocking,9873.77
+WS-X4748-RJ45V+E,^Catalyst 4500E 48-Port PoE 802.3at 10/100/1000(RJ45),12686.92
+WS-X4748-UPOE+E,^Catalyst 4500E 48-Port UPOE 10/100/1000(RJ45),12686.92
+WS-X4904-10GE,^4 port wire speed 10GE card,6027.19
+WS-X4991,,0.00
+WS-X4991=,^Catalyst 4948 Fan Tray (Spare),207.83
+WS-X4K-CLOCK,,0.00
+WS-X5550,^Catalyst 5500/5000 Supervisor IIIG,14043.98
+WS-X6148-45AF,"^Catalyst 6500 PoE 802.3af 10/100, 48 port(RJ45) line card",8308.16
+WS-X6148-FE-SFP,,9352.53
+WS-X6148-GE-45AF,^^^Cat6500 48-Port PoE 802.3af & ePoE 10/100/1000 line card,9872.12
+WS-X6148-GE-TX,"^Catalyst 6500 48-port 10/100/1000 GE Mod., RJ-45",7793.78
+WS-X6148-RJ45V,"^Catalyst 6500 48-port 10/100 Inline Power, RJ-45",7521.23
+WS-X6148A-45AF,"^^Catalyst 6500 48-Port PoE 802.3af 10/100,card w/TDR",8313.36
+WS-X6148A-GE-45AF,^^Cat6500 48-Port PoE 802.3af & ePoE 10/100/1000 w/Jumbo Frame,9352.53
+WS-X6148A-GE-TX,"^Catalyst 6500 48-port 10/100/1000 w/Jumbo Frame, RJ-45",12470.04
+WS-X6148E-GE-45AT,^Cat6500 48-Port PoE+ ready 10/100/1000 w/Jumbo Frame,15587.55
+WS-X6182-2PA,^FlexWAN Module for Cisco 7600 / Catalyst 6000,15052.50
+WS-X6248-RJ-45,^Catalyst 6000 48-port 10/100 RJ-45 Module,13040.48
+WS-X6316-GE-TX,"^EOS: 07/31/04 (See PB #2410) Cat6500 16port 1000TX,RJ45",16050.98
+WS-X6348-RJ-45,"^EOS:01/15/06(PB 2970)C6500 48-p 10/100,Upgrd. to Voice,RJ-45",13504.01
+WS-X6348-RJ45V,"^EOS:01/15/06(PB 2970)C6500 48-port 10/100,Inline Power,RJ-45",13040.48
+WS-X6408A-GBIC,"^Catalyst 6000 8-port GE, Enhanced QoS (Req. GBICs)",10386.50
+WS-X6516-GBIC,EOS:01/15/06(PB 2970)C6500 16-port GigE Mod:Fabric-Enabled,20064.98
+WS-X6516-GE-TX,"^Catalyst 6500 16-port 10/100/1000 GE Module, Cross-Bar",16050.98
+WS-X6516A-GBIC,,15587.55
+WS-X6548-GE-45AF,^^Cat6500 48-port PoE 802.3af & ePoE 10/100/1000 CEF256 card,14548.38
+WS-X6548-GE-TX,Catalyst 6500 48-port fabric-enabled 10/100/1000 Module,12470.04
+WS-X6548V-GE-TX,^Catalyst 6500 48-port fab-enabled 10/100/1000 inline pwr mod,13547.25
+WS-X6704-10GE,,25979.25
+WS-X6708-10G-3C,,50789.43
+WS-X6708-10G-3CXL,C6K 8 port 10 Gigabit Ethernet module with DFC3CXL (req. X2),65727.50
+WS-X6708-10GE,Cat6500 8 port 10 Gigabit Ethernet module (req. DFC and X2),0.00
+WS-X6716-10G-3C,,41566.80
+WS-X6716-10GE,Catalyst 6500 16 port 10 Gigabit Ethernet Base Module,0.00
+WS-X6724-SFP,,20783.40
+WS-X6748-GE-TX,"Cat6500 48-port 10/100/1000 GE Mod: fabric enabled, RJ-45",23900.91
+WS-X6748-SFP,Catalyst 6500 48-port GigE Mod: fabric-enabled (Req. SFPs),29876.14
+WS-X6816-10G-2T,16 Port 10G with DFC4,38241.46
+WS-X6816-10GE,6816 10G baseboard,0.00
+WS-X6848-GE-TX,^48 PORT 1G COPPER BASEBOARD,0.00
+WS-X6848-SFP,Catalyst 6500 48 Port 1G SFP Baseboard,0.00
+WS-X6848-TX-2T,"^C6k 48-port 10/100/1000 GE Mod: fabric enabled, RJ-45 DFC4",17925.68
+WS-X6848-TX-2TXL,"^C6k 48-port 10/100/1000 GE Mod: fabric enabled, RJ-45 DFC4XL",29876.14
+WS-X6904-40G-2T,,43021.64
+WS-X6908-10G-2T,,47801.82
+WS-X6K-SUP1A-2GE,"^EOS: 03/25/05 (See PB #2595) 6500 SUP1A Eng,2GE,Enhanced QoS",6024.98
+WS-X6K-SUP2-2GE,"Catalyst 6500 Supervisor Engine2, 2GE (Req. GBICs)",0.00
+WSP-Q40GLR4L,"QSFP 40G Ethernet - LR4 Lite, LC, 2KM",7332.51
+X2-10G-LR,,0.00
+X2-10GB-CX4,^10GBASE-CX4 X2 Module,623.50
+X2-10GB-ER,10GBASE-ER X2 Module,10391.70
+X2-10GB-LR,^10GBASE-LR X2 Module,5137.04
+X2-10GB-LRM,^10GBASE-LRM X2 Module,1553.56
+X2-10GB-T,^X2 10GBASE-T pluggable transceiver,1033.97
+X2-10GB-ZR,10GBASE-ZR X2 Module,16626.72
+XENPAK-10GB-CX4,^Cisco 10GBASE-CX4 XENPAK Module,623.50
+XENPAK-10GB-LR,^10GBASE-LR XENPAK Module,4014.00
+XENPAK-10GB-LX4,^10GBASE-LX4 XENPAK Module,4156.68
+XENPAK-10GB-SR,^10GBASE-SR XENPAK Module,3117.51
+XFP-10G-MM-SR,10GBASE-SR XFP Module,2708.48
+XFP-10GLR-OC192SR,^Multirate XFP module for 10GBASE-LR and OC192 SR-1,4156.68
+XFP10GLR-192SR-L,Low Power multirate XFP supporting 10GBASE-LR and OC-192 SR,5137.04
+Z3-HW,Meraki Z3 Cloud Managed Teleworker Gateway,605.44
